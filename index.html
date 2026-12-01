@@ -1,0 +1,3041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <meta name="theme-color" content="#24262b" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BANGLAVDHUB — Premium Video Gallery" />
+  <meta property="og:description" content="বাংলাদেশি ও ইন্টারন্যাশনাল প্রিমিয়াম ভিডিও গ্যালারি।" />
+  <meta property="og:image" content="" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BANGLAVDHUB — Premium Video Gallery" />
+  <meta name="twitter:description" content="বাংলাদেশি ও ইন্টারন্যাশনাল প্রিমিয়াম ভিডিও গ্যালারি।" />
+  <meta name="twitter:image" content="" />
+
+  <title id="siteTitleTag">BANGLAVDHUB — Premium Video Gallery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-main: #24262b;
+      --bg-card: #313338;
+      --bg-input: #383a40;
+      --bg-bar: #1e1f22;
+      --accent-primary: #5865f2;
+      --accent-violet: #7c3aed;
+      --accent-soft: #a5b4fc;
+      --accent-red: #f23f43;
+      --accent-blue: #5865f2;
+      --accent-green: #23a55a;
+      --text-main: #f2f3f5;
+      --text-muted: #b5bac1;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Inter', 'Hind Siliguri', sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    button {
+      cursor: pointer;
+      font-family: inherit;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    /* ===== Header ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(30, 31, 34, 0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #818cf8, #5865f2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .search-wrapper {
+      flex: 1;
+      max-width: 500px;
+      min-width: 200px;
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      background: var(--bg-input);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-main);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input::placeholder { color: var(--text-muted); }
+    .search-input:focus { border-color: var(--accent-primary); }
+
+    .search-btn {
+      background: var(--accent-primary);
+      color: #fff;
+      padding: 0 1.2rem;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      transition: 0.2s;
+    }
+    .search-btn:hover { background: #4752c4; }
+
+    /* ===== Layout ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem;
+      flex: 1;
+      width: 100%;
+    }
+
+    .ad-container {
+      width: 100%;
+      margin: 1.5rem 0;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      overflow: hidden;
+    }
+
+    /* ===== Hero ===== */
+    .hero-banner {
+      background: linear-gradient(135deg, #2b2d31, #383a40);
+      border-radius: 16px;
+      padding: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(88, 101, 242, 0.35);
+      gap: 1rem;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    }
+    .hero-text h2 { font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 0.2rem; }
+    .hero-text p { font-size: 0.85rem; color: var(--text-muted); }
+
+    .btn-telegram {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.65rem 1.3rem;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 15px rgba(88, 101, 242, 0.35);
+      transition: 0.2s;
+    }
+    .btn-telegram:hover { filter: brightness(1.1); }
+
+    .section-title {
+      font-size: 1.1rem;
+      color: var(--accent-soft);
+      margin: 1.5rem 0 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ===== Video Grid / Card ===== */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .video-card {
+      background: var(--bg-card);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    }
+    .video-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(88, 101, 242, 0.6);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .thumbnail-wrapper {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: var(--bg-bar);
+      overflow: hidden;
+    }
+    .thumbnail-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .badge-type {
+      position: absolute; top: 10px; right: 10px;
+      background: rgba(30, 31, 34, 0.88);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.65rem;
+      color: var(--accent-soft);
+      border: 1px solid rgba(88, 101, 242, 0.35);
+    }
+    .badge-featured {
+      position: absolute; top: 10px; left: 10px;
+      background: var(--accent-primary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.65rem;
+      color: #fff;
+      font-weight: 700;
+    }
+    .badge-duration {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(30, 31, 34, 0.9);
+      padding: 0.2rem 0.45rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .card-info { padding: 1rem; }
+    .video-title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      color: #fff;
+    }
+    .video-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+    }
+    .card-actions { display: flex; gap: 0.4rem; margin-top: 0.6rem; }
+    .card-share-btn {
+      flex: 1;
+      background: var(--bg-input);
+      color: var(--accent-soft);
+      padding: 0.5rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .card-share-btn:hover {
+      background: var(--accent-primary);
+      color: #fff;
+      border-color: var(--accent-primary);
+    }
+
+    /* ===== Load More ===== */
+    .load-more-wrap { text-align: center; margin: 2rem 0; }
+    .btn-load-more {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 15px rgba(88, 101, 242, 0.35);
+      transition: 0.2s;
+    }
+    .btn-load-more:hover:not(:disabled) { filter: brightness(1.1); }
+    .btn-load-more:disabled { opacity: 0.5; cursor: not-allowed; }
+    .load-status { text-align: center; color: var(--text-muted); font-size: 0.85rem; padding: 1rem; }
+
+    /* ===== Watch Page ===== */
+    .watch-top-bar {
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .watch-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .watch-title { font-size: 1.3rem; color: #fff; font-weight: 700; }
+    .watch-stats-bar {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .watch-stat-pill {
+      background: var(--bg-card);
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .watch-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 1rem;
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+    .watch-actions { display: flex; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+
+    .action-btn {
+      background: var(--bg-input);
+      color: #fff;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: 0.2s;
+    }
+    .action-btn:hover { background: var(--accent-primary); border-color: var(--accent-primary); }
+    .action-btn.copy { color: var(--accent-soft); }
+    .action-btn.copy:hover { color: #fff; }
+    .action-btn.share {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      border: none;
+    }
+    .action-btn.share:hover { filter: brightness(1.1); }
+
+    .suggest-title {
+      font-size: 1.1rem;
+      color: var(--accent-soft);
+      margin: 2rem 0 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 0.5rem;
+    }
+
+    .download-btn-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+
+    .btn-direct-download {
+      background: var(--accent-green);
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 15px rgba(35, 165, 90, 0.35);
+      transition: 0.2s;
+    }
+    .btn-direct-download:hover { background: #1e8e4c; }
+
+    .btn-download-guide {
+      background: linear-gradient(135deg, var(--accent-primary), #4752c4);
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 15px rgba(88, 101, 242, 0.35);
+      transition: 0.2s;
+    }
+    .btn-download-guide:hover { filter: brightness(1.1); }
+
+    /* ===== Locked / Unlock ===== */
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--bg-bar);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(88, 101, 242, 0.25);
+    }
+    .iframe-container.is-locked {
+      aspect-ratio: auto;
+      min-height: 310px;
+      overflow: visible;
+      border: none;
+      background: transparent;
+    }
+    .iframe-container iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .unlock-container {
+      position: relative;
+      width: 100%;
+      min-height: 310px;
+      background: var(--bg-bar);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed rgba(88, 101, 242, 0.5);
+      padding: 1.8rem 1.2rem;
+    }
+    .unlock-icon { font-size: 2.8rem; margin-bottom: 0.6rem; line-height: 1; }
+    .unlock-text {
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+    .unlock-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.3rem;
+      text-align: center;
+      max-width: 460px;
+      line-height: 1.55;
+    }
+    .btn-unlock {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.9rem 1.8rem;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(88, 101, 242, 0.45);
+      transition: 0.2s;
+    }
+    .btn-unlock:hover { filter: brightness(1.1); }
+
+    /* ===== Share Page ===== */
+    .share-page-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(88, 101, 242, 0.25);
+      max-width: 800px;
+      margin: 0 auto;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .share-page-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: var(--bg-bar);
+    }
+    .share-page-body { padding: 2rem; }
+    .share-page-title { font-size: 1.5rem; color: #fff; margin-bottom: 0.8rem; font-weight: 700; }
+    .share-page-desc { font-size: 1rem; color: var(--text-muted); margin-bottom: 2rem; line-height: 1.6; }
+    .share-page-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    .btn-watch-now {
+      background: var(--accent-green);
+      color: #fff;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex: 1;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-watch-now:hover { background: #1e8e4c; }
+
+    .btn-download-now {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex: 1;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn-download-now:hover { filter: brightness(1.1); }
+
+    /* ===== Legal & Guide ===== */
+    .legal-card, .guide-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 2rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 2rem;
+    }
+    .legal-card h1, .guide-card h1 {
+      color: var(--accent-soft);
+      font-size: 1.6rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 0.5rem;
+    }
+    .legal-card p, .legal-card ul, .guide-card p {
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+      line-height: 1.8;
+    }
+    .legal-card ul { padding-left: 1.5rem; }
+
+    .guide-img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin: 1rem auto;
+      display: block;
+    }
+
+    .btn-back-watch {
+      background: var(--bg-input);
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: 0.2s;
+      font-size: 0.9rem;
+    }
+    .btn-back-watch:hover { background: var(--accent-primary); border-color: var(--accent-primary); }
+
+    /* ===== Admin Panel ===== */
+    .admin-panel {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .admin-panel h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1.2rem;
+      color: var(--accent-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .admin-header-actions { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+
+    .btn-visit-site {
+      background: var(--accent-primary);
+      color: #fff;
+      padding: 0.45rem 1rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn-visit-site:hover { background: #4752c4; }
+
+    .btn-back-admin {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 3px 10px rgba(88, 101, 242, 0.35);
+      transition: 0.2s;
+    }
+    .btn-back-admin:hover { filter: brightness(1.1); }
+
+    .admin-owner-bar {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background: var(--bg-bar);
+      border-radius: 12px;
+      border: 1px solid rgba(88, 101, 242, 0.25);
+      align-items: center;
+      justify-content: space-between;
+    }
+    .owner-btn {
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: var(--bg-input);
+      color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: 0.2s;
+    }
+    .owner-btn:hover { border-color: var(--accent-primary); }
+    .owner-btn.active { background: var(--accent-green); color: #fff; border-color: var(--accent-green); }
+
+    .admin-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+    .stat-box {
+      background: var(--bg-input);
+      border-radius: 10px;
+      padding: 0.9rem;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .stat-box .num { font-size: 1.5rem; font-weight: 700; color: #fff; }
+    .stat-box .lbl { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; }
+
+    .form-group { margin-bottom: 1rem; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+    .form-control {
+      width: 100%;
+      padding: 0.8rem;
+      background: var(--bg-input);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border-radius: 8px;
+      outline: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: border-color 0.2s;
+    }
+    .form-control:focus { border-color: var(--accent-primary); }
+    textarea.form-control { min-height: 80px; resize: vertical; }
+
+    .btn-admin {
+      background: var(--accent-primary);
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .btn-admin:hover:not(:disabled) { background: #4752c4; }
+    .btn-admin:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .btn-green { background: var(--accent-green); }
+    .btn-green:hover:not(:disabled) { background: #1e8e4c; }
+
+    .btn-red {
+      background: var(--accent-red);
+      padding: 0.45rem 1rem;
+      font-size: 0.85rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .btn-red-sm { background: var(--accent-red); padding: 0.3rem 0.6rem; font-size: 0.75rem; border-radius: 4px; }
+    .btn-small { padding: 0.3rem 0.6rem; font-size: 0.75rem; border-radius: 4px; }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+    }
+    .btn-outline:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td {
+      padding: 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.9rem;
+      vertical-align: middle;
+    }
+    th { color: var(--text-muted); font-weight: 600; }
+
+    .admin-filters {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+    }
+    .admin-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1rem;
+      gap: 0.5rem;
+    }
+    .admin-pager span { color: var(--text-muted); font-size: 0.85rem; }
+
+    /* ===== Modal ===== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    .modal-overlay.active { opacity: 1; pointer-events: auto; }
+    .modal-content {
+      width: 100%;
+      max-width: 900px;
+      background: var(--bg-card);
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      margin: auto;
+      border: 1px solid rgba(88, 101, 242, 0.3);
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.6);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* Video watermark */
+    .video-watermark {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      z-index: 10;
+      background: rgba(88, 101, 242, 0.9);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      pointer-events: none;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    .edit-modal-body { padding: 1.5rem; max-height: 80vh; overflow-y: auto; }
+
+    /* ===== Footer ===== */
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      margin-top: 2rem;
+      background: var(--bg-bar);
+    }
+    .footer a { color: var(--accent-soft); margin: 0 0.5rem; transition: 0.2s; }
+    .footer a:hover { color: #fff; }
+
+    /* ===== Utility ===== */
+    .hidden { display: none !important; }
+    .empty-state { grid-column: 1 / -1; text-align: center; padding: 3rem; color: var(--text-muted); }
+    .error-box {
+      background: rgba(242, 63, 67, 0.18);
+      border: 1px solid rgba(242, 63, 67, 0.45);
+      color: #fca5a5;
+      padding: 1rem;
+      border-radius: 10px;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    .info-box {
+      background: rgba(88, 101, 242, 0.16);
+      border: 1px solid rgba(88, 101, 242, 0.4);
+      color: #c7d2fe;
+      padding: 0.9rem;
+      border-radius: 10px;
+      margin: 0.8rem 0;
+      font-size: 0.85rem;
+    }
+
+    .skeleton-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+    .skeleton-card {
+      height: 200px;
+      background: var(--bg-card);
+      border-radius: 16px;
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    /* ===== Telegram Popup ===== */
+    .tg-popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 1rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .tg-popup-overlay.active { opacity: 1; pointer-events: auto; }
+    .tg-popup {
+      background: linear-gradient(135deg, #2b2d31, #313338);
+      border: 1px solid rgba(88, 101, 242, 0.5);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      animation: popIn 0.4s ease-out;
+    }
+    @keyframes popIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .tg-popup .tg-icon { font-size: 3.5rem; margin-bottom: 0.8rem; display: block; }
+    .tg-popup h3 { font-size: 1.3rem; color: #fff; margin-bottom: 0.5rem; font-weight: 700; }
+    .tg-popup p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6; }
+    .tg-popup .tg-join {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-violet));
+      color: #fff;
+      padding: 0.9rem 2rem;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      width: 100%;
+      justify-content: center;
+      margin-bottom: 0.7rem;
+      box-shadow: 0 4px 15px rgba(88, 101, 242, 0.4);
+    }
+    .tg-popup .tg-join:hover { filter: brightness(1.1); }
+    .tg-popup .tg-close {
+      background: transparent;
+      color: var(--text-muted);
+      padding: 0.5rem;
+      font-size: 0.85rem;
+      width: 100%;
+      border: none;
+      cursor: pointer;
+    }
+    .tg-popup .tg-close:hover { color: #fff; }
+    .tg-popup .tg-x {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    /* ===== Age Popup ===== */
+    .age-popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(30, 31, 34, 0.94);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 1rem;
+      opacity: 1;
+      transition: opacity 0.3s;
+    }
+    .age-popup {
+      background: var(--bg-card);
+      border: 2px solid var(--accent-primary);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      animation: popIn 0.4s ease-out;
+    }
+    .age-popup h2 { color: var(--accent-red); font-size: 2rem; margin-bottom: 0.5rem; font-weight: 800; }
+    .age-popup p { color: var(--text-main); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6; }
+    .age-popup .age-btns { display: flex; gap: 0.8rem; justify-content: center; }
+    .age-popup .btn-yes {
+      background: var(--accent-green);
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      flex: 1;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .age-popup .btn-yes:hover { background: #1e8e4c; }
+    .age-popup .btn-no {
+      background: transparent;
+      border: 1px solid var(--text-muted);
+      color: var(--text-muted);
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      flex: 1;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .age-popup .btn-no:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+
+    /* ===== Toast & Scroll Top ===== */
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 3000;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      max-width: 90vw;
+      pointer-events: none;
+    }
+    .toast {
+      background: var(--bg-bar);
+      color: #fff;
+      padding: 0.8rem 1.2rem;
+      border-radius: 10px;
+      border-left: 4px solid var(--accent-green);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+      font-size: 0.9rem;
+      font-weight: 500;
+      animation: toastIn 0.25s ease-out;
+      pointer-events: auto;
+    }
+    .toast.error { border-left-color: var(--accent-red); }
+    @keyframes toastIn {
+      from { transform: translateY(16px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .scroll-top-btn {
+      position: fixed;
+      bottom: 24px;
+      left: 20px;
+      z-index: 900;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+      color: #fff;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+      transition: 0.2s;
+    }
+    .scroll-top-btn:hover { background: #4752c4; transform: translateY(-2px); }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 700px) {
+      .header { padding: 0.8rem 1rem; }
+      .logo { font-size: 1.4rem; }
+      .admin-panel { padding: 1.2rem; }
+      .video-grid, .skeleton-grid { grid-template-columns: 1fr; }
+      .admin-filters { grid-template-columns: 1fr; }
+      .guide-card, .legal-card, .share-page-body { padding: 1.2rem; }
+      .age-popup .age-btns { flex-direction: column; }
+      .share-page-actions { flex-direction: column; }
+      .unlock-container { min-height: 280px; padding: 1.4rem 1rem; }
+      .toast-container { right: 50%; transform: translateX(50%); bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= AGE VERIFICATION POPUP ================= -->
+<div id="agePopup" class="age-popup-overlay" style="display:none;">
+  <div class="age-popup">
+    <h2>18+</h2>
+    <p>এই ওয়েবসাইটে প্রাপ্তবয়স্কদের (১৮+) জন্য উপযুক্ত কন্টেন্ট রয়েছে। আপনি কি নিশ্চিত যে আপনার বয়স ১৮ বছরের বেশি?</p>
+    <div class="age-btns">
+      <button class="btn-yes" id="ageYesBtn">হ্যাঁ, আমি ১৮+</button>
+      <button class="btn-no" id="ageNoBtn">না, আমি চলে যাচ্ছি</button>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="header-left">
+    <div class="logo" id="nexoraLogo">BANGLAVDHUB</div>
+    <button type="button" id="backToAdminBtn" class="btn-back-admin hidden">⚡ Admin Panel</button>
+  </div>
+  <div class="search-wrapper" id="searchWrapper">
+    <input type="text" id="searchInput" class="search-input" placeholder="ভিডিও খুঁজুন..." autocomplete="off" />
+    <button class="search-btn" id="searchBtn" aria-label="Search" type="button">🔍</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ================= ADMIN PANEL ================= -->
+  <div id="adminPanelSection" class="admin-panel hidden">
+    <h2>
+      <span>⚡ Admin Dashboard</span>
+      <div class="admin-header-actions">
+        <button type="button" class="btn-visit-site" id="visitSiteBtn">🌐 Visit Site</button>
+        <button class="btn-red" id="logoutBtn">Logout</button>
+      </div>
+    </h2>
+
+    <!-- Owner Controls -->
+    <div class="admin-owner-bar">
+      <div style="font-size:0.85rem;color:var(--text-muted);">
+        🛡️ <strong>Owner Controls:</strong> আপনার নিজের ব্রাউজারে অ্যাড ও লক নিয়ন্ত্রণ করুন
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button type="button" class="owner-btn" id="toggleOwnerNoAdsBtn">🚫 Ads on This Browser: OFF</button>
+        <button type="button" class="owner-btn" id="resetMyUnlockBtn">🔓 Reset My 24h Unlock</button>
+      </div>
+    </div>
+
+    <div class="admin-stats">
+      <div class="stat-box"><div class="num" id="statTotal">—</div><div class="lbl">Total</div></div>
+      <div class="stat-box"><div class="num" id="statPublished">—</div><div class="lbl">Published</div></div>
+      <div class="stat-box"><div class="num" id="statDraft">—</div><div class="lbl">Drafts</div></div>
+      <div class="stat-box"><div class="num" id="statFeatured">—</div><div class="lbl">Featured</div></div>
+    </div>
+
+    <div id="migrationBox" class="info-box hidden">
+      <strong>📦 Migration needed:</strong>
+      <span id="migrationInfo">Checking legacy videos…</span>
+      <button class="btn-outline" id="runMigrationBtn" style="margin-left:0.5rem;">Run Migration</button>
+    </div>
+
+    <!-- Settings -->
+    <div style="margin-bottom:2rem;">
+      <h3 style="font-size:1rem;color:var(--accent-soft);margin-bottom:0.8rem;">⚙️ Site Settings</h3>
+      <form id="settingsForm">
+        <div class="form-group"><label>Site Name</label><input type="text" id="setSiteName" class="form-control" /></div>
+        <div class="form-group"><label>Telegram Link</label><input type="text" id="setTgLink" class="form-control" placeholder="https://t.me/..." /></div>
+        <div class="form-group"><label>Video Watermark Text</label><input type="text" id="setWatermark" class="form-control" placeholder="BANGLAVDHUB.COM" /></div>
+        <div class="form-group">
+          <label>🔒 Share-to-Unlock System</label>
+          <select id="setUnlockEnabled" class="form-control">
+            <option value="yes">ON (শেয়ার করলে ২৪ ঘণ্টার জন্য ভিডিও আনলক হবে)</option>
+            <option value="no">OFF (সব ভিডিও সরাসরি চলবে)</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Hero Title</label><input type="text" id="setHeroTitle" class="form-control" /></div>
+        <div class="form-group"><label>Hero Subtitle</label><input type="text" id="setHeroSubtitle" class="form-control" /></div>
+
+        <div style="margin-top:1rem; margin-bottom:1rem; padding-top:1rem; border-top:1px solid rgba(255,255,255,0.1);">
+          <h4 style="font-size:0.9rem; color:var(--accent-soft); margin-bottom:0.8rem;">📥 Download Guide Settings</h4>
+          <div class="form-group"><label>Guide Page Title</label><input type="text" id="setGuideTitle" class="form-control" placeholder="কীভাবে ভিডিও ডাউনলোড করবেন" /></div>
+          <div class="form-group"><label>Guide Text / Description</label><textarea id="setGuideText" class="form-control" placeholder="বিস্তারিত নিয়ম এখানে লিখুন..."></textarea></div>
+          <div class="form-group"><label>Guide Image 1 URL (Optional)</label><input type="url" id="setGuideImg1" class="form-control" placeholder="https://..." /></div>
+          <div class="form-group"><label>Guide Image 2 URL (Optional)</label><input type="url" id="setGuideImg2" class="form-control" placeholder="https://..." /></div>
+        </div>
+
+        <div style="margin-top:1rem; margin-bottom:1rem; padding-top:1rem; border-top:1px solid rgba(255,255,255,0.1);">
+          <h4 style="font-size:0.9rem; color:var(--accent-soft); margin-bottom:0.8rem;">📜 Legal Pages Text</h4>
+          <div class="form-group"><label>Privacy Policy Text</label><textarea id="setPrivacy" class="form-control" placeholder="আপনার প্রাইভেসি পলিসি এখানে লিখুন..."></textarea></div>
+          <div class="form-group"><label>DMCA Text</label><textarea id="setDmca" class="form-control" placeholder="আপনার DMCA পলিসি এখানে লিখুন..."></textarea></div>
+          <div class="form-group"><label>Terms of Service Text</label><textarea id="setTerms" class="form-control" placeholder="আপনার শর্তাবলী এখানে লিখুন..."></textarea></div>
+        </div>
+
+        <button type="submit" class="btn-admin btn-green" id="saveSettingsBtn">Save Settings</button>
+      </form>
+    </div>
+
+    <!-- Ads -->
+    <div style="margin-bottom:2rem;">
+      <h3 style="font-size:1rem;color:var(--accent-soft);margin-bottom:0.8rem;">📢 Adsterra Ad Scripts</h3>
+      <form id="adsForm">
+        <div class="form-group"><label>Ad 1: Home Page (Top)</label><textarea id="setAdTop" class="form-control" placeholder="Paste Top Ad script here..."></textarea></div>
+        <div class="form-group"><label>Ad 2: Home Page (Native/Below Grid)</label><textarea id="setAdNative" class="form-control" placeholder="Paste Native Banner script here..."></textarea></div>
+        <div class="form-group"><label>Ad 3: Watch Page (Below Video)</label><textarea id="setAdWatch" class="form-control" placeholder="Paste Video Player Ad script here..."></textarea></div>
+        <div class="form-group"><label>Ad 4: Watch Page (Below Suggestions)</label><textarea id="setAdSuggest" class="form-control" placeholder="Paste Suggestion Ad script here..."></textarea></div>
+        <div class="form-group"><label>Ad 5: Home Page (Bottom)</label><textarea id="setAdBottom" class="form-control" placeholder="Paste Bottom Ad script here..."></textarea></div>
+        <button type="submit" class="btn-admin btn-green" id="saveAdsBtn">Save All Ads</button>
+      </form>
+    </div>
+
+    <!-- Upload -->
+    <div style="margin-bottom:2rem;">
+      <h3 style="font-size:1rem;color:var(--accent-soft);margin-bottom:0.8rem;">📽️ Upload Video</h3>
+      <form id="videoForm">
+        <div class="form-group"><label>Video Title *</label><input type="text" id="vTitle" required class="form-control" placeholder="ভিডিওর নাম..." /></div>
+        <div class="form-group"><label>Video Description</label><textarea id="vDesc" class="form-control" placeholder="ভিডিওর বর্ণনা..."></textarea></div>
+        <div class="form-group"><label>Duration (e.g. 10:30) *</label><input type="text" id="vDuration" required class="form-control" placeholder="Minutes:Seconds" /></div>
+        <div class="form-group"><label>Thumbnail Image URL *</label><input type="url" id="vThumb" required class="form-control" placeholder="https://..." /></div>
+        <div class="form-group"><label>Video Embed URL / Iframe Code *</label><textarea id="vUrl" required class="form-control" placeholder="Iframe or https://..."></textarea></div>
+        <div class="form-group"><label>Direct Download URL (Optional)</label><input type="url" id="vDownloadUrl" class="form-control" placeholder="https://... (খালি রাখলে Download Guide খুলবে)" /></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;" class="form-group">
+          <div><label>Type</label><select id="vType" class="form-control"><option value="embed">Embed</option><option value="gdrive">Google Drive</option></select></div>
+          <div><label>Status</label><select id="vStatus" class="form-control"><option value="published">Published</option><option value="draft">Draft</option></select></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr;gap:1rem;" class="form-group">
+          <div><label>Featured</label><select id="vFeatured" class="form-control"><option value="no">No</option><option value="yes">Yes</option></select></div>
+        </div>
+        <button type="submit" class="btn-admin" id="publishBtn">Publish Video</button>
+      </form>
+    </div>
+
+    <!-- Manage Videos -->
+    <div>
+      <h3 style="font-size:1rem;color:var(--accent-soft);margin-bottom:0.8rem;">📋 Manage Videos</h3>
+      <div class="admin-filters">
+        <input type="text" id="adminSearch" class="form-control" placeholder="🔍 Search title…" />
+        <select id="adminStatusFilter" class="form-control">
+          <option value="">All Status</option>
+          <option value="published">Published</option>
+          <option value="draft">Draft</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Title</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="adminVideoTable"><tr><td colspan="3">Loading…</td></tr></tbody>
+        </table>
+      </div>
+      <div class="admin-pager">
+        <button class="btn-outline" id="adminPrevBtn" disabled>◀ Prev</button>
+        <span id="adminPageInfo">Page 1</span>
+        <button class="btn-outline" id="adminNextBtn" disabled>Next ▶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PUBLIC SITE ================= -->
+  <div id="userWebsiteContent">
+
+    <!-- Home Page -->
+    <div id="homePageView">
+      <div id="adTopContainer" class="ad-container"></div>
+
+      <div class="hero-banner">
+        <div class="hero-text">
+          <h2 id="heroTitle">BANGLAVDHUB Premium</h2>
+          <p id="heroSubtitle">বাংলাদেশি ও ইন্টারন্যাশনাল প্রিমিয়াম ভিডিও</p>
+        </div>
+        <a href="#" id="telegramBtn" target="_blank" rel="noopener" class="btn-telegram">✈️ Telegram</a>
+      </div>
+
+      <h2 class="section-title">🔥 Most Viewed Videos</h2>
+      <div id="topVideosGrid" class="video-grid hidden">
+        <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+      </div>
+
+      <div id="searchBanner" class="info-box hidden"></div>
+
+      <h2 class="section-title" id="latestSectionTitle">🆕 Latest Videos</h2>
+      <div id="loadingSkeleton" class="skeleton-grid">
+        <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+      </div>
+      <div id="videoGrid" class="video-grid hidden"></div>
+
+      <div id="adNativeContainer" class="ad-container"></div>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button class="btn-load-more" id="loadMoreBtn">Load More</button>
+      </div>
+      <div id="loadStatus" class="load-status"></div>
+
+      <div id="adBottomContainer" class="ad-container"></div>
+    </div>
+
+    <!-- Share Page -->
+    <div id="sharePageView" class="hidden">
+      <div style="margin-bottom:1rem; text-align:center;">
+        <a href="#" id="backToHomeFromShare" class="btn-back-watch">← Go to Home</a>
+      </div>
+      <div id="shareErrorBox" class="error-box hidden" style="max-width:800px;margin:0 auto;"></div>
+      <div class="share-page-card" id="sharePageCard">
+        <img id="sharePageImg" class="share-page-img" src="" alt="Video Thumbnail">
+        <div class="share-page-body">
+          <h1 class="share-page-title" id="sharePageTitle">Loading…</h1>
+          <p class="share-page-desc" id="sharePageDesc"></p>
+          <div class="share-page-actions">
+            <button class="btn-watch-now" id="shareWatchBtn" type="button">▶ Watch Now</button>
+            <a href="#" class="btn-download-now" id="shareDownloadBtn">📥 Download Video</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Watch Page -->
+    <div id="watchPageView" class="hidden">
+      <div class="watch-top-bar">
+        <button type="button" class="btn-back-watch" id="watchBackHomeBtn">← Back to Home</button>
+      </div>
+      <div id="watchIframeContainer" class="iframe-container"></div>
+
+      <div id="adWatchContainer" class="ad-container"></div>
+
+      <div class="watch-header" style="margin-top:1.5rem;">
+        <div>
+          <h1 class="watch-title" id="watchTitle"></h1>
+          <div class="watch-stats-bar">
+            <span class="watch-stat-pill" id="watchViewsPill">👁️ 0 views</span>
+            <span class="watch-stat-pill hidden" id="watchDurationPill">⏱️ 00:00</span>
+          </div>
+          <div class="watch-desc" id="watchDesc"></div>
+          <div class="download-btn-row">
+            <a href="#" id="directDownloadBtn" target="_blank" rel="noopener" class="btn-direct-download hidden">📥 Download Video Now</a>
+            <a href="#" id="downloadGuideBtn" class="btn-download-guide" onclick="openGuidePage(event)">📖 How to Download Video</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="watch-actions">
+        <button class="action-btn copy" id="watchShareCopy" type="button">📋 Copy Link</button>
+        <button class="action-btn share" id="watchShareNativeBtn" type="button">📤 Share</button>
+      </div>
+
+      <h2 class="suggest-title">You May Also Like</h2>
+      <div id="suggestedVideosGrid" class="video-grid"></div>
+
+      <div id="adSuggestContainer" class="ad-container"></div>
+    </div>
+
+    <!-- Download Guide Page -->
+    <div id="guidePageView" class="hidden">
+      <div style="margin-bottom:1rem;">
+        <a href="#" id="backToWatchBtn" class="btn-back-watch" onclick="backToWatch(event)">← Back to Video</a>
+      </div>
+      <div class="guide-card">
+        <h1 id="guidePageTitle">কীভাবে ভিডিও ডাউনলোড করবেন</h1>
+        <p id="guidePageText" style="white-space: pre-wrap;">বিস্তারিত নির্দেশনা এখানে আসবে...</p>
+        <img id="guidePageImg1" src="" class="guide-img hidden" alt="Guide Step 1">
+        <img id="guidePageImg2" src="" class="guide-img hidden" alt="Guide Step 2">
+      </div>
+    </div>
+
+    <!-- Legal Pages -->
+    <div id="legalPageView" class="hidden">
+      <div style="margin-bottom:1rem;">
+        <a href="#" id="backToHomeFromLegal" class="btn-back-watch">← Back to Home</a>
+      </div>
+      <div class="legal-card">
+        <h1 id="legalTitle">Privacy Policy</h1>
+        <div id="legalContent" style="white-space: pre-wrap;"></div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer" id="footerText">
+  <div style="margin-bottom:0.8rem;">© 2025 BANGLAVDHUB. All rights reserved.</div>
+  <div>
+    <a href="#" onclick="openLegalPage('privacy', event)">Privacy Policy</a> |
+    <a href="#" onclick="openLegalPage('dmca', event)">DMCA</a> |
+    <a href="#" onclick="openLegalPage('terms', event)">Terms of Service</a>
+  </div>
+</footer>
+
+<!-- Edit Modal -->
+<div id="editModal" class="modal-overlay" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <button class="modal-close" id="closeEditBtn" aria-label="Close">&times;</button>
+    <div class="edit-modal-body">
+      <h2 style="font-size:1.2rem;margin-bottom:1rem;color:var(--accent-soft);">Edit Video</h2>
+      <form id="editForm">
+        <input type="hidden" id="eId" />
+        <div class="form-group"><label>Video Title</label><input type="text" id="eTitle" required class="form-control" /></div>
+        <div class="form-group"><label>Description</label><textarea id="eDesc" class="form-control"></textarea></div>
+        <div class="form-group"><label>Duration (e.g. 10:30)</label><input type="text" id="eDuration" required class="form-control" /></div>
+        <div class="form-group"><label>Thumbnail URL</label><input type="url" id="eThumb" required class="form-control" /></div>
+        <div class="form-group"><label>Embed URL / Iframe</label><textarea id="eUrl" required class="form-control"></textarea></div>
+        <div class="form-group"><label>Direct Download URL (Optional)</label><input type="url" id="eDownloadUrl" class="form-control" placeholder="https://..." /></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;" class="form-group">
+          <div><label>Type</label><select id="eType" class="form-control"><option value="embed">Embed</option><option value="gdrive">Google Drive</option></select></div>
+          <div><label>Status</label><select id="eStatus" class="form-control"><option value="published">Published</option><option value="draft">Draft</option></select></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr;gap:1rem;" class="form-group">
+          <div><label>Featured</label><select id="eFeatured" class="form-control"><option value="no">No</option><option value="yes">Yes</option></select></div>
+        </div>
+        <button type="submit" class="btn-admin btn-green" id="editSaveBtn">Update Video</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Telegram Popup -->
+<div id="tgPopup" class="tg-popup-overlay">
+  <div class="tg-popup">
+    <button class="tg-x" id="tgCloseX" aria-label="Close">&times;</button>
+    <span class="tg-icon">✈️</span>
+    <h3>Join Our Telegram</h3>
+    <p>নতুন ভিডিও, এক্সক্লুসিভ আপডেট ও প্রিমিয়াম কন্টেন্ট পেতে আমাদের Telegram চ্যানেলে যোগ দিন!</p>
+    <a href="#" id="tgJoinBtn" target="_blank" rel="noopener" class="tg-join">📢 Join Telegram Channel</a>
+    <button class="tg-close" id="tgCloseBtn" type="button">পরে দেখব</button>
+  </div>
+</div>
+
+<!-- Toast & Scroll Top -->
+<div id="toastContainer" class="toast-container"></div>
+<button id="scrollTopBtn" class="scroll-top-btn hidden" aria-label="Scroll to top" type="button">⬆</button>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script>
+/* ==============================================================
+   TOAST & SCROLL TO TOP
+============================================================== */
+function showToast(msg, type = 'success') {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const el = document.createElement('div');
+  el.className = 'toast' + (type === 'error' ? ' error' : '');
+  el.textContent = msg;
+  container.appendChild(el);
+  setTimeout(() => {
+    el.style.opacity = '0';
+    el.style.transition = 'opacity 0.25s';
+    setTimeout(() => el.remove(), 260);
+  }, 2600);
+}
+
+const scrollBtn = document.getElementById('scrollTopBtn');
+window.addEventListener('scroll', () => {
+  scrollBtn.classList.toggle('hidden', window.scrollY < 320);
+}, { passive: true });
+scrollBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+/* ==============================================================
+   POPUP LOGIC (12h Cache)
+============================================================== */
+const POPUP_EXPIRY = 12 * 60 * 60 * 1000;
+
+function checkPopups() {
+  if (isAdmin) return;
+  const ageVerified = localStorage.getItem('ageVerifiedTime');
+  const now = Date.now();
+  if (!ageVerified || (now - Number(ageVerified) > POPUP_EXPIRY)) {
+    document.getElementById('agePopup').style.display = 'flex';
+  } else {
+    document.getElementById('agePopup').style.display = 'none';
+    const tgVerified = localStorage.getItem('tgVerifiedTime');
+    if (!tgVerified || (now - Number(tgVerified) > POPUP_EXPIRY)) {
+      showTelegramPopup();
+    }
+  }
+}
+
+document.getElementById('ageYesBtn').addEventListener('click', () => {
+  localStorage.setItem('ageVerifiedTime', Date.now());
+  document.getElementById('agePopup').style.display = 'none';
+  showTelegramPopup();
+});
+
+document.getElementById('ageNoBtn').addEventListener('click', () => {
+  window.location.href = 'https://www.google.com';
+});
+
+function showTelegramPopup() {
+  if (isAdmin) return;
+  const tgVerified = localStorage.getItem('tgVerifiedTime');
+  if (tgVerified && (Date.now() - Number(tgVerified) <= POPUP_EXPIRY)) return;
+  const popup = document.getElementById('tgPopup');
+  const joinBtn = document.getElementById('tgJoinBtn');
+  if (cachedTelegramLink) joinBtn.href = cachedTelegramLink;
+  setTimeout(() => popup.classList.add('active'), 800);
+}
+
+function closeTelegramPopup() {
+  localStorage.setItem('tgVerifiedTime', Date.now());
+  document.getElementById('tgPopup').classList.remove('active');
+}
+
+document.getElementById('tgCloseX').onclick = closeTelegramPopup;
+document.getElementById('tgCloseBtn').onclick = closeTelegramPopup;
+document.getElementById('tgPopup').addEventListener('click', (e) => {
+  if (e.target.id === 'tgPopup') closeTelegramPopup();
+});
+document.getElementById('tgJoinBtn').addEventListener('click', () => {
+  localStorage.setItem('tgVerifiedTime', Date.now());
+  setTimeout(closeTelegramPopup, 300);
+});
+
+/* ==============================================================
+   CONFIG
+============================================================== */
+const firebaseConfig = {
+  apiKey: "AIzaSyBN0LgYymz-qd__BBrceulBH04TTuGqQ_Y",
+  authDomain: "banglahub-4eb08.firebaseapp.com",
+  projectId: "banglahub-4eb08",
+  storageBucket: "banglahub-4eb08.firebasestorage.app",
+  messagingSenderId: "831989145453",
+  appId: "1:831989145453:web:af385ab2e895386ed50464"
+};
+
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+const auth = firebase.auth();
+auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(() => {});
+
+const ADMIN_EMAIL = "admin@banglahub.com";
+const CACHE_TTL = 10 * 60 * 1000;
+const CACHE_SCHEMA = "v21";
+const PAGE_SIZE = 30;
+const FALLBACK_TS = firebase.firestore.Timestamp.fromMillis(946684800000);
+const viewedInSession = new Set();
+
+/* ==============================================================
+   SHARE TO UNLOCK LOGIC & OWNER CONTROLS
+============================================================== */
+const UNLOCK_TTL = 24 * 60 * 60 * 1000;
+let currentWatermarkText = 'BANGLAVDHUB.COM';
+let shareUnlockEnabled = true;
+
+function isOwnerNoAds() {
+  return localStorage.getItem('ownerNoAds') === '1';
+}
+
+function updateOwnerControlsUI() {
+  const btn = document.getElementById('toggleOwnerNoAdsBtn');
+  if (!btn) return;
+  const active = isOwnerNoAds();
+  btn.classList.toggle('active', active);
+  btn.textContent = active ? '🚫 Ads on This Browser: BLOCKED' : '🚫 Ads on This Browser: OFF';
+}
+
+document.getElementById('toggleOwnerNoAdsBtn').onclick = () => {
+  if (isOwnerNoAds()) {
+    localStorage.removeItem('ownerNoAds');
+    showToast('এই ব্রাউজারে Ads চালু করা হয়েছে।');
+  } else {
+    localStorage.setItem('ownerNoAds', '1');
+    showToast('✅ এই ব্রাউজারে Ads বন্ধ করা হয়েছে!');
+  }
+  updateOwnerControlsUI();
+};
+
+document.getElementById('resetMyUnlockBtn').onclick = () => {
+  localStorage.removeItem('shareUnlockedTime');
+  showToast('🔓 ২৪ ঘণ্টার আনলক রিসেট হয়েছে (লগআউট করে টেস্ট করুন)।');
+};
+
+function isUnlocked() {
+  if (isAdmin || !shareUnlockEnabled) return true;
+  const unlockedTime = localStorage.getItem('shareUnlockedTime');
+  if (!unlockedTime) return false;
+  return (Date.now() - Number(unlockedTime)) < UNLOCK_TTL;
+}
+
+function unlockVideo() {
+  localStorage.setItem('shareUnlockedTime', Date.now());
+  showToast('✅ সব ভিডিও ২৪ ঘণ্টার জন্য আনলক হয়েছে!');
+  if (publicState.activeVideo) {
+    renderPlayer(publicState.activeVideo);
+  }
+}
+
+/* ==============================================================
+   UTILS
+============================================================== */
+function escapeHtml(s) {
+  if (s == null) return '';
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function isHttpsUrl(u) {
+  if (!u) return false;
+  try {
+    const p = new URL(u);
+    return p.protocol === 'https:';
+  } catch (e) { return false; }
+}
+
+function normalizeEmbed(raw) {
+  if (!raw) return '';
+  let url = String(raw).trim();
+  if (url.toLowerCase().includes('<iframe')) {
+    const m = url.match(/src\s*=\s*["']([^"']+)["']/i);
+    url = m && m[1] ? m[1] : '';
+  }
+  url = url.trim();
+  if (!isHttpsUrl(url)) return '';
+  return url;
+}
+
+function gdriveToPreview(url) {
+  if (!url) return '';
+  const m = url.match(/\/file\/d\/([^/]+)/);
+  if (m && m[1]) return 'https://drive.google.com/file/d/' + m[1] + '/preview';
+  return url;
+}
+
+function isGdriveUrl(url) {
+  return /^https:\/\/drive\.google\.com\//i.test(url || '');
+}
+
+function titleLower(t) { return String(t || '').toLowerCase().trim(); }
+
+function debounce(fn, ms) {
+  let t;
+  return function () {
+    clearTimeout(t);
+    t = setTimeout(fn, ms);
+  };
+}
+
+/* ==============================================================
+   CACHE
+============================================================== */
+function ck(key) { return 'cache_' + CACHE_SCHEMA + '_' + key; }
+
+function cacheSet(key, data) {
+  try {
+    localStorage.setItem(ck(key), JSON.stringify({ t: Date.now(), d: data }));
+  } catch (e) {
+    try {
+      pruneCache();
+      localStorage.setItem(ck(key), JSON.stringify({ t: Date.now(), d: data }));
+    } catch (_) {}
+  }
+}
+
+function cacheGet(key) {
+  try {
+    const raw = localStorage.getItem(ck(key));
+    if (!raw) return null;
+    const obj = JSON.parse(raw);
+    if (!obj || typeof obj.t !== 'number') return null;
+    if (Date.now() - obj.t > CACHE_TTL) {
+      localStorage.removeItem(ck(key));
+      return null;
+    }
+    return obj.d;
+  } catch (e) { return null; }
+}
+
+function pruneCache() {
+  try {
+    const keys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.indexOf('cache_') === 0) keys.push(k);
+    }
+    keys.forEach(k => {
+      try {
+        const obj = JSON.parse(localStorage.getItem(k));
+        if (!obj || !obj.t || Date.now() - obj.t > CACHE_TTL) localStorage.removeItem(k);
+      } catch (e) { localStorage.removeItem(k); }
+    });
+  } catch (e) {}
+}
+
+function cacheClearPublic() {
+  try {
+    const toDel = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.indexOf('cache_' + CACHE_SCHEMA + '_') === 0) toDel.push(k);
+    }
+    toDel.forEach(k => localStorage.removeItem(k));
+  } catch (e) {}
+}
+
+/* ==============================================================
+   SETTINGS & ADS LOADER
+============================================================== */
+let cachedTelegramLink = '';
+
+async function loadSettingsDoc(docId, force) {
+  const key = 'settings_' + docId;
+  if (!force) {
+    const c = cacheGet(key);
+    if (c) return c;
+  }
+  try {
+    const doc = await db.collection('settings').doc(docId).get();
+    if (doc.exists) {
+      const data = doc.data();
+      cacheSet(key, data);
+      return data;
+    }
+    return null;
+  } catch (e) {
+    return cacheGet(key) || null;
+  }
+}
+
+function applyGeneralSettings(general) {
+  if (!general) return;
+
+  if (general.siteName) {
+    document.getElementById('nexoraLogo').textContent = general.siteName;
+    document.getElementById('siteTitleTag').textContent = general.siteName + ' — Premium Video Gallery';
+    document.getElementById('setSiteName').value = general.siteName;
+  }
+  if (general.telegramLink && isHttpsUrl(general.telegramLink)) {
+    document.getElementById('telegramBtn').href = general.telegramLink;
+    cachedTelegramLink = general.telegramLink;
+  }
+  if (general.telegramLink) document.getElementById('setTgLink').value = general.telegramLink;
+  if (general.heroTitle) {
+    document.getElementById('heroTitle').textContent = general.heroTitle;
+    document.getElementById('setHeroTitle').value = general.heroTitle;
+  }
+  if (general.heroSubtitle) {
+    document.getElementById('heroSubtitle').textContent = general.heroSubtitle;
+    document.getElementById('setHeroSubtitle').value = general.heroSubtitle;
+  }
+
+  shareUnlockEnabled = general.shareUnlockEnabled !== false;
+  document.getElementById('setUnlockEnabled').value = shareUnlockEnabled ? 'yes' : 'no';
+
+  if (general.watermarkText) {
+    currentWatermarkText = general.watermarkText;
+    document.getElementById('setWatermark').value = general.watermarkText;
+  } else {
+    document.getElementById('setWatermark').value = 'BANGLAVDHUB.COM';
+  }
+
+  if (general.guideTitle) {
+    document.getElementById('guidePageTitle').textContent = general.guideTitle;
+    document.getElementById('setGuideTitle').value = general.guideTitle;
+  }
+  if (general.guideText) {
+    document.getElementById('guidePageText').textContent = general.guideText;
+    document.getElementById('setGuideText').value = general.guideText;
+  }
+  if (general.guideImg1 && isHttpsUrl(general.guideImg1)) {
+    document.getElementById('guidePageImg1').src = general.guideImg1;
+    document.getElementById('guidePageImg1').classList.remove('hidden');
+    document.getElementById('setGuideImg1').value = general.guideImg1;
+  }
+  if (general.guideImg2 && isHttpsUrl(general.guideImg2)) {
+    document.getElementById('guidePageImg2').src = general.guideImg2;
+    document.getElementById('guidePageImg2').classList.remove('hidden');
+    document.getElementById('setGuideImg2').value = general.guideImg2;
+  }
+  if (general.privacyText) document.getElementById('setPrivacy').value = general.privacyText;
+  if (general.dmcaText) document.getElementById('setDmca').value = general.dmcaText;
+  if (general.termsText) document.getElementById('setTerms').value = general.termsText;
+}
+
+async function loadSiteSettings(force) {
+  const general = await loadSettingsDoc('general', force);
+  applyGeneralSettings(general);
+
+  const ads = await loadSettingsDoc('ads', force);
+  if (ads) {
+    document.getElementById('setAdTop').value = ads.adTop || '';
+    document.getElementById('setAdNative').value = ads.adNative || '';
+    document.getElementById('setAdWatch').value = ads.adWatch || '';
+    document.getElementById('setAdSuggest').value = ads.adSuggest || '';
+    document.getElementById('setAdBottom').value = ads.adBottom || '';
+    if (!ads.adTop && ads.bannerScript) {
+      document.getElementById('setAdTop').value = ads.bannerScript;
+    }
+    if (!isAdmin && !isOwnerNoAds()) {
+      renderAd('adTopContainer', ads.adTop || ads.bannerScript);
+      renderAd('adNativeContainer', ads.adNative);
+      renderAd('adWatchContainer', ads.adWatch);
+      renderAd('adSuggestContainer', ads.adSuggest);
+      renderAd('adBottomContainer', ads.adBottom);
+    }
+  }
+}
+
+function renderAd(containerId, scriptCode) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  container.innerHTML = '';
+  if (!scriptCode || isAdmin || isOwnerNoAds()) return;
+  try {
+    const range = document.createRange();
+    range.selectNode(container);
+    container.appendChild(range.createContextualFragment(scriptCode));
+  } catch (e) {
+    console.warn('Ad script error', containerId, e);
+  }
+}
+
+/* ==============================================================
+   ADMIN LOGIN, VIEW SWITCHER & LOGO CLICK
+============================================================== */
+let isAdmin = false;
+let publicBooted = false;
+let adminViewMode = 'admin'; // 'admin' or 'site'
+
+function switchToSiteView() {
+  adminViewMode = 'site';
+  document.getElementById('adminPanelSection').classList.add('hidden');
+  document.getElementById('userWebsiteContent').classList.remove('hidden');
+  document.getElementById('searchWrapper').classList.remove('hidden');
+  document.getElementById('backToAdminBtn').classList.toggle('hidden', !isAdmin);
+  window.scrollTo(0, 0);
+  if (!publicBooted) {
+    publicBooted = true;
+    loadPublicSite();
+  }
+}
+
+function switchToAdminView(refresh = true) {
+  adminViewMode = 'admin';
+  const fc = document.getElementById('watchIframeContainer');
+  if (fc) {
+    fc.innerHTML = '';
+    fc.classList.remove('is-locked');
+  }
+  document.getElementById('adminPanelSection').classList.remove('hidden');
+  document.getElementById('userWebsiteContent').classList.add('hidden');
+  document.getElementById('searchWrapper').classList.add('hidden');
+  document.getElementById('backToAdminBtn').classList.add('hidden');
+  window.scrollTo(0, 0);
+  if (refresh && isAdmin) {
+    refreshAdminList(true);
+    refreshAdminStats();
+  }
+}
+
+document.getElementById('visitSiteBtn').onclick = () => switchToSiteView();
+document.getElementById('backToAdminBtn').onclick = () => switchToAdminView(true);
+
+let _clicks = 0, _lastClick = 0;
+document.getElementById('nexoraLogo').addEventListener('click', () => {
+  const now = Date.now();
+  _clicks = (now - _lastClick > 1500) ? 1 : _clicks + 1;
+  _lastClick = now;
+
+  if (_clicks === 3) {
+    _clicks = 0;
+    if (isAdmin) {
+      switchToAdminView(true);
+      return;
+    }
+    const pass = prompt('🔐 Enter Admin Password:');
+    if (pass) {
+      auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)
+        .then(() => auth.signInWithEmailAndPassword(ADMIN_EMAIL, pass))
+        .then(() => {
+          showToast('✅ Login Successful!');
+          setTimeout(() => location.reload(), 400);
+        })
+        .catch(() => showToast('❌ Wrong Password!', 'error'));
+    }
+    return;
+  }
+
+  if (!isAdmin || adminViewMode === 'site') {
+    showHomePage(true);
+  }
+});
+
+document.getElementById('logoutBtn').onclick = () => {
+  auth.signOut().then(() => {
+    cacheClearPublic();
+    location.reload();
+  });
+};
+
+/* ==============================================================
+   AUTH STATE
+============================================================== */
+auth.onAuthStateChanged(user => {
+  isAdmin = !!(user && user.email === ADMIN_EMAIL);
+
+  if (isAdmin) {
+    document.getElementById('tgPopup').classList.remove('active');
+    document.getElementById('agePopup').style.display = 'none';
+    updateOwnerControlsUI();
+
+    if (adminViewMode === 'site') {
+      switchToSiteView();
+    } else {
+      switchToAdminView(false);
+    }
+
+    loadAdminSettingsForm().catch(() => {});
+    initAdmin();
+  } else {
+    adminViewMode = 'admin';
+    document.getElementById('backToAdminBtn').classList.add('hidden');
+    document.getElementById('adminPanelSection').classList.add('hidden');
+    document.getElementById('userWebsiteContent').classList.remove('hidden');
+    document.getElementById('searchWrapper').classList.remove('hidden');
+    if (!publicBooted) {
+      publicBooted = true;
+      loadPublicSite();
+    }
+  }
+});
+
+/* ==============================================================
+   ADMIN — SETTINGS / ADS (NO PAGE RELOAD)
+============================================================== */
+async function loadAdminSettingsForm() {
+  await loadSiteSettings(false);
+}
+
+document.getElementById('settingsForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('saveSettingsBtn');
+  btn.disabled = true;
+  btn.textContent = 'Saving…';
+
+  const payload = {
+    siteName: document.getElementById('setSiteName').value.trim(),
+    telegramLink: document.getElementById('setTgLink').value.trim(),
+    watermarkText: document.getElementById('setWatermark').value.trim(),
+    shareUnlockEnabled: document.getElementById('setUnlockEnabled').value === 'yes',
+    heroTitle: document.getElementById('setHeroTitle').value.trim(),
+    heroSubtitle: document.getElementById('setHeroSubtitle').value.trim(),
+    guideTitle: document.getElementById('setGuideTitle').value.trim(),
+    guideText: document.getElementById('setGuideText').value.trim(),
+    guideImg1: document.getElementById('setGuideImg1').value.trim(),
+    guideImg2: document.getElementById('setGuideImg2').value.trim(),
+    privacyText: document.getElementById('setPrivacy').value.trim(),
+    dmcaText: document.getElementById('setDmca').value.trim(),
+    termsText: document.getElementById('setTerms').value.trim()
+  };
+
+  try {
+    await db.collection('settings').doc('general').set(payload, { merge: true });
+    cacheClearPublic();
+    cacheSet('settings_general', payload);
+    applyGeneralSettings(payload);
+    showToast('✅ Settings সেভ হয়েছে!');
+  } catch (err) {
+    showToast('Save failed: ' + err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Save Settings';
+  }
+};
+
+document.getElementById('adsForm').onsubmit = async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('saveAdsBtn');
+  btn.disabled = true;
+  btn.textContent = 'Saving…';
+
+  const payload = {
+    adTop: document.getElementById('setAdTop').value,
+    adNative: document.getElementById('setAdNative').value,
+    adWatch: document.getElementById('setAdWatch').value,
+    adSuggest: document.getElementById('setAdSuggest').value,
+    adBottom: document.getElementById('setAdBottom').value
+  };
+
+  try {
+    await db.collection('settings').doc('ads').set(payload, { merge: true });
+    cacheClearPublic();
+    cacheSet('settings_ads', payload);
+    showToast('✅ সব Ads সেভ হয়েছে!');
+  } catch (err) {
+    showToast('Save failed: ' + err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Save All Ads';
+  }
+};
+
+/* ==============================================================
+   ADMIN — PUBLISH
+============================================================== */
+document.getElementById('videoForm').onsubmit = async (e) => {
+  e.preventDefault();
+  if (!isAdmin) return;
+
+  const btn = document.getElementById('publishBtn');
+  if (btn.disabled) return;
+
+  const title = document.getElementById('vTitle').value.trim();
+  const desc = document.getElementById('vDesc').value.trim();
+  const duration = document.getElementById('vDuration').value.trim();
+  const thumb = document.getElementById('vThumb').value.trim();
+  const rawUrl = document.getElementById('vUrl').value;
+  const dlUrl = document.getElementById('vDownloadUrl').value.trim();
+  const type = document.getElementById('vType').value;
+  const status = document.getElementById('vStatus').value;
+  const featured = document.getElementById('vFeatured').value === 'yes';
+
+  if (!title) return showToast('Title required', 'error');
+  if (!duration) return showToast('Duration required (e.g. 10:30)', 'error');
+  if (!isHttpsUrl(thumb)) return showToast('Thumbnail must be https://', 'error');
+  if (dlUrl && !isHttpsUrl(dlUrl)) return showToast('Download URL must be https://', 'error');
+
+  const finalUrl = normalizeEmbed(rawUrl);
+  if (!finalUrl) return showToast('Invalid embed URL', 'error');
+
+  btn.disabled = true;
+  btn.textContent = 'Publishing…';
+
+  try {
+    await db.collection('videos').add({
+      title,
+      description: desc,
+      duration,
+      titleLowercase: titleLower(title),
+      thumbnail: thumb,
+      videoUrl: finalUrl,
+      downloadUrl: dlUrl,
+      type,
+      status,
+      featured,
+      views: 0,
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+    });
+    cacheClearPublic();
+    showToast('✅ Video published!');
+    document.getElementById('videoForm').reset();
+    if (publicBooted) loadPublicPage(true);
+    await refreshAdminList(true);
+    await refreshAdminStats();
+  } catch (err) {
+    showToast('Publish failed: ' + err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Publish Video';
+  }
+};
+
+/* ==============================================================
+   ADMIN — LIST + STATS
+============================================================== */
+const adminState = { cursor: null, pageIndex: 0, lastDocs: [] };
+
+function buildAdminQuery() {
+  const term = (document.getElementById('adminSearch').value || '').trim().toLowerCase();
+  const status = document.getElementById('adminStatusFilter').value;
+  let q = db.collection('videos');
+  if (status) q = q.where('status', '==', status);
+  if (term) {
+    q = q.where('titleLowercase', '>=', term)
+         .where('titleLowercase', '<=', term + '\uf8ff')
+         .orderBy('titleLowercase');
+  } else {
+    q = q.orderBy('createdAt', 'desc')
+         .orderBy(firebase.firestore.FieldPath.documentId(), 'desc');
+  }
+  return q.limit(PAGE_SIZE);
+}
+
+async function refreshAdminList(reset) {
+  const tbody = document.getElementById('adminVideoTable');
+  if (reset) {
+    adminState.cursor = null;
+    adminState.pageIndex = 0;
+    adminState.lastDocs = [];
+  }
+  tbody.innerHTML = '<tr><td colspan="3">Loading…</td></tr>';
+
+  let q = buildAdminQuery();
+  if (adminState.cursor) q = q.startAfter(adminState.cursor);
+
+  try {
+    const snap = await q.get();
+    const rows = snap.docs;
+
+    if (!rows.length) {
+      tbody.innerHTML = '<tr><td colspan="3">No videos found on this page.</td></tr>';
+      document.getElementById('adminNextBtn').disabled = true;
+      document.getElementById('adminPrevBtn').disabled = adminState.pageIndex === 0;
+      document.getElementById('adminPageInfo').textContent = 'Page ' + (adminState.pageIndex + 1);
+      return;
+    }
+
+    tbody.innerHTML = rows.map(doc => {
+      const v = doc.data() || {};
+      const st = v.status || 'published';
+      return `<tr>
+        <td>${escapeHtml(v.title || '(untitled)')}${v.featured ? ' ⭐' : ''}</td>
+        <td>${escapeHtml(st)}</td>
+        <td style="white-space:nowrap;">
+          <button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#23a55a;margin-right:4px;" data-link="${escapeHtml(doc.id)}">🔗 Link</button>
+          <button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#5865f2;margin-right:4px;" data-edit="${escapeHtml(doc.id)}">Edit</button>
+          <button class="btn-red-sm" data-del="${escapeHtml(doc.id)}">Del</button>
+        </td>
+      </tr>`;
+    }).join('');
+
+    tbody.querySelectorAll('[data-link]').forEach(b =>
+      b.onclick = () => copyText(buildShareUrl(b.getAttribute('data-link')), '✅ Share লিংক কপি হয়েছে!')
+    );
+    tbody.querySelectorAll('[data-edit]').forEach(b =>
+      b.onclick = () => openEditModal(b.getAttribute('data-edit'))
+    );
+    tbody.querySelectorAll('[data-del]').forEach(b =>
+      b.onclick = () => deleteVideo(b.getAttribute('data-del'))
+    );
+
+    adminState.lastDocs[adminState.pageIndex] = snap.docs;
+    adminState.cursor = snap.docs[snap.docs.length - 1];
+
+    document.getElementById('adminNextBtn').disabled = rows.length < PAGE_SIZE;
+    document.getElementById('adminPrevBtn').disabled = adminState.pageIndex === 0;
+    document.getElementById('adminPageInfo').textContent = 'Page ' + (adminState.pageIndex + 1);
+  } catch (err) {
+    tbody.innerHTML = '<tr><td colspan="3">Error: ' + escapeHtml(err.message) + '</td></tr>';
+  }
+}
+
+async function refreshAdminStats() {
+  const setNum = (id, val) => document.getElementById(id).textContent = val;
+  try {
+    const coll = db.collection('videos');
+    if (typeof coll.count === 'function') {
+      const [total, published, draft, featured] = await Promise.all([
+        coll.count().get(),
+        coll.where('status', '==', 'published').count().get(),
+        coll.where('status', '==', 'draft').count().get(),
+        coll.where('featured', '==', true).count().get()
+      ]);
+      setNum('statTotal', total.data().count);
+      setNum('statPublished', published.data().count);
+      setNum('statDraft', draft.data().count);
+      setNum('statFeatured', featured.data().count);
+      return;
+    }
+  } catch (e) {}
+  ['statTotal', 'statPublished', 'statDraft', 'statFeatured'].forEach(id => setNum(id, '?'));
+}
+
+document.getElementById('adminNextBtn').onclick = () => {
+  if (!adminState.cursor) return;
+  adminState.pageIndex++;
+  refreshAdminList(false);
+};
+
+document.getElementById('adminPrevBtn').onclick = () => {
+  if (adminState.pageIndex === 0) return;
+  adminState.pageIndex--;
+  const prevDocs = adminState.lastDocs[adminState.pageIndex];
+  if (prevDocs && prevDocs.length) {
+    adminState.cursor = adminState.pageIndex === 0
+      ? null
+      : adminState.lastDocs[adminState.pageIndex - 1][PAGE_SIZE - 1];
+    refreshAdminList(false);
+  } else {
+    adminState.pageIndex = 0;
+    adminState.cursor = null;
+    refreshAdminList(false);
+  }
+};
+
+document.getElementById('adminSearch').addEventListener('input', debounce(() => refreshAdminList(true), 400));
+document.getElementById('adminStatusFilter').addEventListener('change', () => refreshAdminList(true));
+
+async function initAdmin() {
+  await refreshAdminList(true);
+  await refreshAdminStats();
+  await checkMigrationNeeded();
+}
+
+async function deleteVideo(id) {
+  if (!isAdmin) return;
+  if (!confirm('Delete this video metadata?')) return;
+  try {
+    await db.collection('videos').doc(id).delete();
+    cacheClearPublic();
+    showToast('🗑️ Video deleted.');
+    if (publicBooted) loadPublicPage(true);
+    await refreshAdminList(true);
+    await refreshAdminStats();
+  } catch (err) {
+    showToast('Delete failed: ' + err.message, 'error');
+  }
+}
+
+async function openEditModal(id) {
+  try {
+    const doc = await db.collection('videos').doc(id).get();
+    if (!doc.exists) {
+      showToast('Video not found', 'error');
+      return;
+    }
+    const v = doc.data();
+    document.getElementById('eId').value = id;
+    document.getElementById('eTitle').value = v.title || '';
+    document.getElementById('eDesc').value = v.description || '';
+    document.getElementById('eDuration').value = v.duration || '';
+    document.getElementById('eThumb').value = v.thumbnail || '';
+    document.getElementById('eUrl').value = v.videoUrl || '';
+    document.getElementById('eDownloadUrl').value = v.downloadUrl || '';
+    document.getElementById('eType').value = v.type || 'embed';
+    document.getElementById('eStatus').value = v.status || 'published';
+    document.getElementById('eFeatured').value = v.featured ? 'yes' : 'no';
+    document.getElementById('editModal').classList.add('active');
+  } catch (e) {
+    showToast('Load failed: ' + e.message, 'error');
+  }
+}
+
+document.getElementById('closeEditBtn').onclick = () =>
+  document.getElementById('editModal').classList.remove('active');
+
+document.getElementById('editForm').onsubmit = async (e) => {
+  e.preventDefault();
+  if (!isAdmin) return;
+
+  const id = document.getElementById('eId').value;
+  const title = document.getElementById('eTitle').value.trim();
+  const desc = document.getElementById('eDesc').value.trim();
+  const duration = document.getElementById('eDuration').value.trim();
+  const thumb = document.getElementById('eThumb').value.trim();
+  const dlUrl = document.getElementById('eDownloadUrl').value.trim();
+  const finalUrl = normalizeEmbed(document.getElementById('eUrl').value);
+
+  if (!title) return showToast('Title required', 'error');
+  if (!isHttpsUrl(thumb)) return showToast('Thumbnail must be https://', 'error');
+  if (dlUrl && !isHttpsUrl(dlUrl)) return showToast('Download URL must be https://', 'error');
+  if (!finalUrl) return showToast('Invalid embed URL', 'error');
+
+  const btn = document.getElementById('editSaveBtn');
+  btn.disabled = true;
+  btn.textContent = 'Saving…';
+
+  try {
+    await db.collection('videos').doc(id).update({
+      title,
+      description: desc,
+      duration,
+      titleLowercase: titleLower(title),
+      thumbnail: thumb,
+      videoUrl: finalUrl,
+      downloadUrl: dlUrl,
+      type: document.getElementById('eType').value,
+      status: document.getElementById('eStatus').value,
+      featured: document.getElementById('eFeatured').value === 'yes'
+    });
+    cacheClearPublic();
+    document.getElementById('editModal').classList.remove('active');
+    showToast('✅ Video updated!');
+    if (publicBooted) loadPublicPage(true);
+    await refreshAdminList(true);
+    await refreshAdminStats();
+  } catch (err) {
+    showToast('Update failed: ' + err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Update Video';
+  }
+};
+
+/* ==============================================================
+   MIGRATION
+============================================================== */
+async function checkMigrationNeeded() {
+  const box = document.getElementById('migrationBox');
+  const info = document.getElementById('migrationInfo');
+  try {
+    const sample = await db.collection('videos').limit(50).get();
+    let legacyCount = 0;
+    sample.forEach(d => {
+      const v = d.data();
+      if (!v.status || !('titleLowercase' in v)) legacyCount++;
+    });
+    if (legacyCount > 0) {
+      box.classList.remove('hidden');
+      info.textContent = `Sample found ${legacyCount} legacy doc(s).`;
+    } else {
+      box.classList.add('hidden');
+    }
+  } catch (e) {
+    box.classList.add('hidden');
+  }
+}
+
+document.getElementById('runMigrationBtn').onclick = async () => {
+  if (!isAdmin) return;
+  if (!confirm('Migrate legacy videos?')) return;
+
+  const info = document.getElementById('migrationInfo');
+  const btn = document.getElementById('runMigrationBtn');
+  btn.disabled = true;
+
+  try {
+    let lastDoc = null;
+    let processed = 0;
+    const BATCH_LIMIT = 400;
+
+    while (true) {
+      let q = db.collection('videos')
+        .orderBy(firebase.firestore.FieldPath.documentId())
+        .limit(200);
+      if (lastDoc) q = q.startAfter(lastDoc);
+      const snap = await q.get();
+      if (snap.empty) break;
+
+      lastDoc = snap.docs[snap.docs.length - 1];
+      let batch = db.batch();
+      let inBatch = 0;
+
+      for (const d of snap.docs) {
+        const v = d.data() || {};
+        const patch = {};
+        if (!v.status) patch.status = 'published';
+        if (v.title && !('titleLowercase' in v)) patch.titleLowercase = titleLower(v.title);
+        if (!v.createdAt) patch.createdAt = FALLBACK_TS;
+        if (Object.keys(patch).length === 0) continue;
+        batch.update(d.ref, patch);
+        inBatch++;
+        processed++;
+        if (inBatch >= BATCH_LIMIT) {
+          await batch.commit();
+          batch = db.batch();
+          inBatch = 0;
+        }
+      }
+      if (inBatch > 0) await batch.commit();
+
+      info.textContent = `Migrated ${processed} doc(s)…`;
+      if (snap.docs.length < 200) break;
+    }
+
+    cacheClearPublic();
+    info.textContent = `Migration complete.`;
+    showToast('✅ Migration complete.');
+    await refreshAdminList(true);
+    await refreshAdminStats();
+  } catch (err) {
+    showToast('Migration failed: ' + err.message, 'error');
+    info.textContent = 'Failed.';
+  } finally {
+    btn.disabled = false;
+  }
+};
+
+/* ==============================================================
+   PUBLIC — PAGINATION, SEARCH, WATCH PAGE, SHARE PAGE, LEGAL PAGE
+============================================================== */
+const publicState = {
+  searchTerm: '',
+  isSearch: false,
+  loaded: [],
+  loadedIds: new Set(),
+  cursor: null,
+  pageIndex: 0,
+  hasMore: true,
+  isLoading: false,
+  requestSeq: 0,
+  activeVideo: null
+};
+
+function buildPublicQuery() {
+  if (publicState.isSearch) {
+    const term = publicState.searchTerm;
+    return db.collection('videos')
+      .where('status', '==', 'published')
+      .where('titleLowercase', '>=', term)
+      .where('titleLowercase', '<=', term + '\uf8ff')
+      .orderBy('titleLowercase')
+      .limit(PAGE_SIZE);
+  }
+  return db.collection('videos')
+    .where('status', '==', 'published')
+    .orderBy('createdAt', 'desc')
+    .orderBy(firebase.firestore.FieldPath.documentId(), 'desc')
+    .limit(PAGE_SIZE);
+}
+
+function buildCursorFromDoc(doc, kind) {
+  if (!doc) return null;
+  if (kind === 'search') {
+    const d = doc.data() || {};
+    return { kind: 'search', titleLowercase: d.titleLowercase || '', docId: doc.id };
+  }
+  const d = doc.data() || {};
+  const ts = d.createdAt;
+  const millis = (ts && typeof ts.toMillis === 'function')
+    ? ts.toMillis()
+    : (ts && typeof ts.seconds === 'number') ? ts.seconds * 1000 : 0;
+  return { kind: 'main', createdAtMillis: millis, docId: doc.id };
+}
+
+async function fetchPage(cursor) {
+  const q = buildPublicQuery();
+  let args = null;
+  if (cursor) {
+    if (cursor.kind === 'search') args = [cursor.titleLowercase, cursor.docId];
+    else {
+      const ts = firebase.firestore.Timestamp.fromMillis(cursor.createdAtMillis || 0);
+      args = [ts, cursor.docId];
+    }
+  }
+  return await (args ? q.startAfter(...args) : q).get();
+}
+
+function publicCacheKey() {
+  return publicState.isSearch
+    ? `search_${publicState.searchTerm}_p${publicState.pageIndex}`
+    : `all_p${publicState.pageIndex}`;
+}
+
+async function loadPublicPage(reset) {
+  if (publicState.isLoading) return;
+  publicState.isLoading = true;
+
+  const seq = ++publicState.requestSeq;
+  const grid = document.getElementById('videoGrid');
+  const skel = document.getElementById('loadingSkeleton');
+  const moreWrap = document.getElementById('loadMoreWrap');
+  const status = document.getElementById('loadStatus');
+
+  if (reset) {
+    publicState.loaded = [];
+    publicState.loadedIds = new Set();
+    publicState.cursor = null;
+    publicState.pageIndex = 0;
+    publicState.hasMore = true;
+    grid.classList.add('hidden');
+    moreWrap.classList.add('hidden');
+    skel.style.display = 'grid';
+    status.textContent = '';
+  } else {
+    const btn = document.getElementById('loadMoreBtn');
+    btn.disabled = true;
+    btn.textContent = 'Loading…';
+  }
+
+  const key = publicCacheKey();
+  let videos = [];
+  let cursorNext = null;
+
+  const cached = cacheGet(key);
+  if (cached && Array.isArray(cached.videos) && cached.videos.length > 0 && cached.cursor !== undefined) {
+    videos = cached.videos;
+    cursorNext = cached.cursor;
+  } else {
+    try {
+      const snap = await fetchPage(publicState.cursor);
+      videos = snap.docs.map(d => {
+        const v = d.data() || {};
+        return {
+          id: d.id,
+          title: v.title || '',
+          description: v.description || '',
+          duration: v.duration || '',
+          thumbnail: v.thumbnail || '',
+          videoUrl: v.videoUrl || '',
+          downloadUrl: v.downloadUrl || '',
+          type: v.type || 'embed',
+          featured: !!v.featured,
+          views: v.views || 0
+        };
+      });
+      cursorNext = snap.docs.length
+        ? buildCursorFromDoc(snap.docs[snap.docs.length - 1], publicState.isSearch ? 'search' : 'main')
+        : null;
+      if (videos.length > 0) {
+        cacheSet(key, { videos, cursor: cursorNext });
+      }
+    } catch (err) {
+      if (seq !== publicState.requestSeq) return;
+      skel.style.display = 'none';
+      grid.classList.remove('hidden');
+      grid.innerHTML = `<div class="error-box">ভিডিও লোড করা যায়নি। ${escapeHtml(err.message)}</div>`;
+      publicState.isLoading = false;
+      return;
+    }
+  }
+
+  if (seq !== publicState.requestSeq) return;
+
+  videos.forEach(v => {
+    if (!publicState.loadedIds.has(v.id)) {
+      publicState.loaded.push(v);
+      publicState.loadedIds.add(v.id);
+    }
+  });
+
+  publicState.cursor = cursorNext;
+  publicState.hasMore = videos.length === PAGE_SIZE && !!cursorNext;
+
+  renderPublicVideos();
+  skel.style.display = 'none';
+  grid.classList.remove('hidden');
+  moreWrap.classList.toggle('hidden', !publicState.hasMore);
+
+  const btn = document.getElementById('loadMoreBtn');
+  btn.disabled = false;
+  btn.textContent = 'Load More';
+
+  if (!publicState.hasMore) {
+    status.textContent = publicState.loaded.length
+      ? 'সব ভিডিও লোড হয়েছে।'
+      : (publicState.isSearch ? 'কিছু পাওয়া যায়নি।' : 'কোনো ভিডিও নেই।');
+  } else {
+    status.textContent = '';
+  }
+
+  publicState.isLoading = false;
+}
+
+function renderPublicVideos() {
+  const grid = document.getElementById('videoGrid');
+  if (!publicState.loaded.length) {
+    grid.innerHTML = `<div class="empty-state">কোনো ভিডিও পাওয়া যায়নি।</div>`;
+    return;
+  }
+  grid.innerHTML = publicState.loaded.map(v => {
+    const thumb = isHttpsUrl(v.thumbnail) ? v.thumbnail : '';
+    return `
+      <div class="video-card" onclick="openWatchPage('${escapeHtml(v.id)}')">
+        <div class="thumbnail-wrapper">
+          ${v.featured ? '<span class="badge-featured">⭐ Featured</span>' : ''}
+          <img src="${escapeHtml(thumb)}" class="thumbnail-img" loading="lazy" alt="${escapeHtml(v.title)}" onerror="this.style.opacity='0.15'" />
+          <span class="badge-type">${escapeHtml((v.type || 'embed').toUpperCase())}</span>
+          ${v.duration ? `<span class="badge-duration">${escapeHtml(v.duration)}</span>` : ''}
+        </div>
+        <div class="card-info">
+          <div class="video-title">${escapeHtml(v.title)}</div>
+          ${v.description ? `<div class="video-desc">${escapeHtml(v.description)}</div>` : ''}
+          <div class="card-actions">
+            <button class="card-share-btn" onclick="event.stopPropagation(); shareVideoById('${escapeHtml(v.id)}')" type="button">📤 Share</button>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+document.getElementById('loadMoreBtn').onclick = () => {
+  if (!publicState.hasMore || publicState.isLoading) return;
+  publicState.pageIndex++;
+  loadPublicPage(false);
+};
+
+function executeSearch(forceRefresh) {
+  const val = document.getElementById('searchInput').value.trim().toLowerCase();
+  if (!forceRefresh && val === publicState.searchTerm && publicState.isSearch) return;
+
+  if (!val) {
+    if (!publicState.isSearch && !forceRefresh) return;
+    publicState.isSearch = false;
+    publicState.searchTerm = '';
+    document.getElementById('searchBanner').classList.add('hidden');
+    document.getElementById('latestSectionTitle').textContent = '🆕 Latest Videos';
+    showHomePage(true);
+    loadPublicPage(true);
+    return;
+  }
+
+  publicState.isSearch = true;
+  publicState.searchTerm = val;
+
+  const banner = document.getElementById('searchBanner');
+  banner.classList.remove('hidden');
+  banner.innerHTML = `🔎 Searching titles starting with "<strong>${escapeHtml(val)}</strong>".`;
+  document.getElementById('latestSectionTitle').textContent = '🔎 Search Results';
+
+  showHomePage(true);
+  loadPublicPage(true);
+}
+
+let searchDebounce = null;
+document.getElementById('searchInput').addEventListener('input', () => {
+  clearTimeout(searchDebounce);
+  searchDebounce = setTimeout(() => executeSearch(false), 400);
+});
+document.getElementById('searchInput').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    clearTimeout(searchDebounce);
+    executeSearch(true);
+  }
+});
+document.getElementById('searchBtn').addEventListener('click', () => {
+  clearTimeout(searchDebounce);
+  executeSearch(true);
+});
+
+/* ==============================================================
+   VIEWS LOGIC
+============================================================== */
+function hideAllViews() {
+  const fc = document.getElementById('watchIframeContainer');
+  fc.innerHTML = '';
+  fc.classList.remove('is-locked');
+  document.getElementById('homePageView').classList.add('hidden');
+  document.getElementById('watchPageView').classList.add('hidden');
+  document.getElementById('guidePageView').classList.add('hidden');
+  document.getElementById('sharePageView').classList.add('hidden');
+  document.getElementById('legalPageView').classList.add('hidden');
+  window.scrollTo(0, 0);
+}
+
+function showHomePage(push = true) {
+  hideAllViews();
+  document.getElementById('homePageView').classList.remove('hidden');
+  if (push && location.search) {
+    try { history.pushState(null, '', location.pathname); } catch (e) {}
+  }
+}
+
+document.getElementById('watchBackHomeBtn').onclick = () => showHomePage(true);
+
+async function openWatchPage(videoId, push = true) {
+  hideAllViews();
+  document.getElementById('watchPageView').classList.remove('hidden');
+  document.getElementById('watchTitle').textContent = 'Loading…';
+  document.getElementById('watchDesc').textContent = '';
+  document.getElementById('watchViewsPill').textContent = '👁️ —';
+  document.getElementById('watchDurationPill').classList.add('hidden');
+  document.getElementById('directDownloadBtn').classList.add('hidden');
+
+  let v = publicState.loaded.find(x => x.id === videoId);
+
+  if (!v) {
+    try {
+      const doc = await db.collection('videos').doc(videoId).get();
+      if (doc.exists) {
+        const d = doc.data() || {};
+        if ((d.status || 'published') === 'published') {
+          v = {
+            id: doc.id,
+            title: d.title || '',
+            description: d.description || '',
+            duration: d.duration || '',
+            thumbnail: d.thumbnail || '',
+            videoUrl: d.videoUrl || '',
+            downloadUrl: d.downloadUrl || '',
+            type: d.type || 'embed',
+            featured: !!d.featured,
+            views: d.views || 0
+          };
+        }
+      }
+    } catch (e) {}
+  }
+
+  if (!v) {
+    document.getElementById('watchTitle').textContent = 'Video Not Found';
+    document.getElementById('watchDesc').textContent = 'This video is unavailable (deleted, draft, or invalid link).';
+    document.getElementById('watchIframeContainer').innerHTML = '';
+    document.getElementById('suggestedVideosGrid').innerHTML = '';
+    return;
+  }
+
+  publicState.activeVideo = v;
+
+  if (push) {
+    const targetUrl = '?v=' + encodeURIComponent(v.id);
+    if (location.search !== targetUrl) {
+      try { history.pushState(null, '', targetUrl); } catch (e) {}
+    }
+  }
+
+  let displayViews = Number(v.views) || 0;
+  if (!viewedInSession.has(v.id)) {
+    viewedInSession.add(v.id);
+    displayViews += 1;
+    v.views = displayViews;
+    db.collection('videos').doc(v.id)
+      .update({ views: firebase.firestore.FieldValue.increment(1) })
+      .catch(() => {});
+  }
+
+  document.getElementById('watchTitle').textContent = v.title || '';
+  document.getElementById('watchViewsPill').textContent = '👁️ ' + displayViews.toLocaleString() + ' views';
+
+  if (v.duration) {
+    const dp = document.getElementById('watchDurationPill');
+    dp.textContent = '⏱️ ' + v.duration;
+    dp.classList.remove('hidden');
+  }
+
+  document.getElementById('watchDesc').textContent = v.description || '';
+
+  const dlBtn = document.getElementById('directDownloadBtn');
+  if (v.downloadUrl && isHttpsUrl(v.downloadUrl)) {
+    dlBtn.href = v.downloadUrl;
+    dlBtn.classList.remove('hidden');
+  } else {
+    dlBtn.classList.add('hidden');
+  }
+
+  renderPlayer(v);
+  renderSuggestions(v);
+}
+
+function renderPlayer(v) {
+  const fc = document.getElementById('watchIframeContainer');
+
+  if (isUnlocked()) {
+    fc.classList.remove('is-locked');
+    let url = v.videoUrl || '';
+    if (v.type === 'gdrive') url = gdriveToPreview(url);
+
+    const watermarkHtml = `<div class="video-watermark">${escapeHtml(currentWatermarkText)}</div>`;
+    fc.innerHTML = watermarkHtml;
+
+    if (!isHttpsUrl(url)) {
+      fc.innerHTML += `<div class="error-box" style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center;">Invalid video URL</div>`;
+    } else {
+      const iframe = document.createElement('iframe');
+      iframe.src = url;
+      iframe.title = v.title || 'Video player';
+      iframe.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'no-referrer';
+      if (v.type !== 'gdrive' && !isGdriveUrl(url)) {
+        iframe.sandbox = 'allow-scripts allow-same-origin allow-presentation allow-popups';
+      }
+      fc.appendChild(iframe);
+    }
+  } else {
+    fc.classList.add('is-locked');
+    fc.innerHTML = `
+      <div class="unlock-container">
+        <span class="unlock-icon">🔒</span>
+        <div class="unlock-text">ভিডিওটি লক করা আছে!</div>
+        <div class="unlock-desc">
+          ভিডিওটি দেখতে হলে নিচের বাটনে ক্লিক করে আমাদের ওয়েবসাইটটি আপনার বন্ধুদের সাথে শেয়ার করুন।
+          <br><br>
+          <strong style="color:#23a55a;">একবার শেয়ার করলেই ২৪ ঘণ্টার জন্য সব ভিডিও আনলক হয়ে যাবে!</strong>
+        </div>
+        <button class="btn-unlock" id="unlockVideoBtn" type="button">📤 Share to Unlock Video</button>
+      </div>`;
+    document.getElementById('unlockVideoBtn').onclick = () => triggerUnlock(v.id, v.title);
+  }
+}
+
+async function triggerUnlock(id, title) {
+  const shareUrl = buildShareUrl(id);
+  const shareData = {
+    title: title || 'BANGLAVDHUB Video',
+    text: 'এই ভিডিওটি দেখুন! | BANGLAVDHUB',
+    url: shareUrl
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+      unlockVideo();
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+      unlockVideo();
+    }
+  } else {
+    copyText(shareUrl, '✅ শেয়ার লিংক কপি হয়েছে! বন্ধুদের পাঠান।');
+    unlockVideo();
+  }
+}
+
+function renderSuggestions(v) {
+  const words = (v.title || '').toLowerCase().split(/\s+/).filter(w => w.length > 3);
+  let suggestions = publicState.loaded.filter(x => {
+    if (x.id === v.id) return false;
+    const xTitle = (x.title || '').toLowerCase();
+    return words.some(w => xTitle.includes(w));
+  }).slice(0, 6);
+
+  if (suggestions.length < 6) {
+    const fallback = publicState.loaded
+      .filter(x => x.id !== v.id && !suggestions.find(s => s.id === x.id))
+      .slice(0, 6 - suggestions.length);
+    suggestions = suggestions.concat(fallback);
+  }
+
+  const sGrid = document.getElementById('suggestedVideosGrid');
+  if (suggestions.length === 0) {
+    sGrid.innerHTML = '<div style="color:var(--text-muted);font-size:0.85rem;">No suggestions available.</div>';
+  } else {
+    sGrid.innerHTML = suggestions.map(s => {
+      const thumb = isHttpsUrl(s.thumbnail) ? s.thumbnail : '';
+      return `
+        <div class="video-card" onclick="openWatchPage('${escapeHtml(s.id)}')">
+          <div class="thumbnail-wrapper">
+            <img src="${escapeHtml(thumb)}" class="thumbnail-img" loading="lazy" alt="${escapeHtml(s.title)}" onerror="this.style.opacity='0.15'" />
+            <span class="badge-type">${escapeHtml((s.type || 'embed').toUpperCase())}</span>
+            ${s.duration ? `<span class="badge-duration">${escapeHtml(s.duration)}</span>` : ''}
+          </div>
+          <div class="card-info">
+            <div class="video-title">${escapeHtml(s.title)}</div>
+          </div>
+        </div>`;
+    }).join('');
+  }
+}
+
+async function openSharePage(videoId, push = true) {
+  hideAllViews();
+  document.getElementById('sharePageView').classList.remove('hidden');
+  document.getElementById('shareErrorBox').classList.add('hidden');
+  document.getElementById('sharePageCard').classList.remove('hidden');
+  document.getElementById('sharePageTitle').textContent = 'Loading…';
+  document.getElementById('sharePageDesc').textContent = '';
+  document.getElementById('sharePageImg').src = '';
+
+  if (push) {
+    const targetUrl = '?share=' + encodeURIComponent(videoId);
+    if (location.search !== targetUrl) {
+      try { history.pushState(null, '', targetUrl); } catch (e) {}
+    }
+  }
+
+  let v = publicState.loaded.find(x => x.id === videoId);
+
+  if (!v) {
+    try {
+      const doc = await db.collection('videos').doc(videoId).get();
+      if (doc.exists) {
+        const d = doc.data() || {};
+        if ((d.status || 'published') === 'published') {
+          v = {
+            id: doc.id,
+            title: d.title || '',
+            description: d.description || '',
+            thumbnail: d.thumbnail || '',
+            downloadUrl: d.downloadUrl || ''
+          };
+        }
+      }
+    } catch (e) {}
+  }
+
+  if (!v) {
+    document.getElementById('sharePageCard').classList.add('hidden');
+    const errBox = document.getElementById('shareErrorBox');
+    errBox.textContent = 'Video not found or unavailable.';
+    errBox.classList.remove('hidden');
+    return;
+  }
+
+  renderSharePageData(v);
+}
+
+function renderSharePageData(v) {
+  document.getElementById('sharePageImg').src = isHttpsUrl(v.thumbnail) ? v.thumbnail : '';
+  document.getElementById('sharePageTitle').textContent = v.title || '';
+  document.getElementById('sharePageDesc').textContent = v.description || 'No description available.';
+  document.getElementById('shareWatchBtn').onclick = () => openWatchPage(v.id, true);
+
+  const dlBtn = document.getElementById('shareDownloadBtn');
+  if (v.downloadUrl && isHttpsUrl(v.downloadUrl)) {
+    dlBtn.href = v.downloadUrl;
+    dlBtn.target = '_blank';
+    dlBtn.rel = 'noopener';
+    dlBtn.onclick = null;
+  } else {
+    dlBtn.href = '#';
+    dlBtn.removeAttribute('target');
+    dlBtn.onclick = (e) => { e.preventDefault(); openGuidePage(e, true); };
+  }
+}
+
+function openGuidePage(event, push = true) {
+  if (event) event.preventDefault();
+  hideAllViews();
+  document.getElementById('guidePageView').classList.remove('hidden');
+  if (push) {
+    try { history.pushState(null, '', '?page=guide'); } catch (e) {}
+  }
+}
+
+function backToWatch(event) {
+  if (event) event.preventDefault();
+  if (publicState.activeVideo) openWatchPage(publicState.activeVideo.id, true);
+  else showHomePage(true);
+}
+
+async function openLegalPage(type, event, push = true) {
+  if (event) event.preventDefault();
+  hideAllViews();
+  document.getElementById('legalPageView').classList.remove('hidden');
+
+  const titleMap = { privacy: 'Privacy Policy', dmca: 'DMCA Policy', terms: 'Terms of Service' };
+  const fallbackMap = {
+    privacy: 'No Privacy Policy has been added yet.',
+    dmca: 'No DMCA Policy has been added yet.',
+    terms: 'No Terms of Service has been added yet.'
+  };
+
+  document.getElementById('legalTitle').textContent = titleMap[type] || 'Legal Information';
+  document.getElementById('legalContent').textContent = 'Loading…';
+
+  if (push) {
+    try { history.pushState(null, '', '?page=' + encodeURIComponent(type)); } catch (e) {}
+  }
+
+  const d = await loadSettingsDoc('general', false);
+  let text = fallbackMap[type] || '';
+  if (d) {
+    if (type === 'privacy' && d.privacyText) text = d.privacyText;
+    if (type === 'dmca' && d.dmcaText) text = d.dmcaText;
+    if (type === 'terms' && d.termsText) text = d.termsText;
+  }
+  document.getElementById('legalContent').textContent = text;
+}
+
+document.getElementById('backToHomeFromShare').onclick = (e) => { e.preventDefault(); showHomePage(true); };
+document.getElementById('backToHomeFromLegal').onclick = (e) => { e.preventDefault(); showHomePage(true); };
+
+window.addEventListener('popstate', () => handleRouting(false));
+
+async function handleRouting(push = false) {
+  const params = new URLSearchParams(location.search);
+  const vid = params.get('v');
+  const shareId = params.get('share');
+  const page = params.get('page');
+
+  if (vid) await openWatchPage(vid, push);
+  else if (shareId) await openSharePage(shareId, push);
+  else if (page === 'guide') openGuidePage(null, push);
+  else if (page === 'privacy' || page === 'dmca' || page === 'terms') await openLegalPage(page, null, push);
+  else showHomePage(push);
+}
+
+/* ==============================================================
+   TOP VIDEOS (MOST VIEWED)
+============================================================== */
+async function loadTopVideos() {
+  const grid = document.getElementById('topVideosGrid');
+  try {
+    const snap = await db.collection('videos')
+      .where('status', '==', 'published')
+      .orderBy('views', 'desc')
+      .limit(5)
+      .get();
+
+    if (snap.empty) {
+      grid.innerHTML = '<div style="color:var(--text-muted);font-size:0.85rem;padding:1rem;">No top videos yet.</div>';
+      grid.classList.remove('hidden');
+      return;
+    }
+
+    grid.innerHTML = snap.docs.map(doc => {
+      const v = doc.data();
+      const thumb = isHttpsUrl(v.thumbnail) ? v.thumbnail : '';
+      return `
+        <div class="video-card" onclick="openWatchPage('${escapeHtml(doc.id)}')">
+          <div class="thumbnail-wrapper">
+            <img src="${escapeHtml(thumb)}" class="thumbnail-img" loading="lazy" alt="${escapeHtml(v.title)}" onerror="this.style.opacity='0.15'" />
+            <span class="badge-type">TOP</span>
+            ${v.duration ? `<span class="badge-duration">${escapeHtml(v.duration)}</span>` : ''}
+          </div>
+          <div class="card-info">
+            <div class="video-title">${escapeHtml(v.title)}</div>
+          </div>
+        </div>`;
+    }).join('');
+    grid.classList.remove('hidden');
+  } catch (e) {
+    grid.innerHTML = `<div class="error-box">Could not load top videos. Ensure index exists.</div>`;
+    grid.classList.remove('hidden');
+  }
+}
+
+/* ==============================================================
+   SHARE
+============================================================== */
+function buildShareUrl(videoId) {
+  return location.origin + location.pathname + '?share=' + encodeURIComponent(videoId);
+}
+
+async function shareVideo(v) {
+  if (!v || !v.id) return;
+  const url = buildShareUrl(v.id);
+  const shareData = {
+    title: v.title || 'BANGLAVDHUB Video',
+    text: (v.title || 'Watch this video') + ' | BANGLAVDHUB',
+    url
+  };
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+    }
+  }
+  copyText(url, '✅ ভিডিওর শেয়ার লিংক কপি হয়েছে!');
+}
+
+async function shareVideoById(id) {
+  let v = publicState.loaded.find(x => x.id === id);
+  if (!v) {
+    try {
+      const doc = await db.collection('videos').doc(id).get();
+      if (doc.exists) v = { id: doc.id, ...doc.data() };
+    } catch (e) {}
+  }
+  if (v) shareVideo(v);
+}
+
+document.getElementById('watchShareCopy').onclick = () => {
+  if (!publicState.activeVideo) return;
+  copyText(buildShareUrl(publicState.activeVideo.id), '✅ শেয়ার লিংক কপি হয়েছে!');
+};
+
+document.getElementById('watchShareNativeBtn').onclick = async () => {
+  if (!publicState.activeVideo) return;
+  await shareVideo(publicState.activeVideo);
+};
+
+function copyText(text, msg) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text)
+      .then(() => showToast(msg || '✅ Copied!'))
+      .catch(() => fallbackCopy(text, msg));
+  } else {
+    fallbackCopy(text, msg);
+  }
+}
+
+function fallbackCopy(text, msg) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+    showToast(msg || '✅ Copied!');
+  } catch (e) {
+    prompt('Copy:', text);
+  }
+  document.body.removeChild(ta);
+}
+
+/* ==============================================================
+   PUBLIC BOOT
+============================================================== */
+async function loadPublicSite() {
+  await loadSiteSettings(false);
+  await loadPublicPage(true);
+  await loadTopVideos();
+  await handleRouting(false);
+  checkPopups();
+}
+</script>
+</body>
+</html>
