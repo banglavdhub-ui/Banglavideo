@@ -44,7 +44,6 @@ button{cursor:pointer;font-family:inherit;border:none;background:none;color:inhe
 .video-card:hover{transform:translateY(-4px);border-color:rgba(88,101,242,.6);box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .thumbnail-wrapper{position:relative;aspect-ratio:16/9;background:var(--bg-bar);overflow:hidden}
 .thumbnail-img{width:100%;height:100%;object-fit:cover;display:block}
-.badge-type{position:absolute;top:10px;right:10px;background:rgba(30,31,34,.88);padding:.2rem .6rem;border-radius:6px;font-size:.65rem;color:var(--accent-soft);border:1px solid rgba(88,101,242,.35)}
 .badge-featured{position:absolute;top:10px;left:10px;background:var(--accent-primary);padding:.2rem .6rem;border-radius:6px;font-size:.65rem;color:#fff;font-weight:700}
 .badge-category{position:absolute;top:10px;left:10px;background:rgba(124,58,237,.9);padding:.2rem .6rem;border-radius:6px;font-size:.65rem;color:#fff;font-weight:700}
 .badge-duration{position:absolute;bottom:10px;right:10px;background:rgba(30,31,34,.9);padding:.2rem .45rem;border-radius:4px;font-size:.75rem;color:#fff;font-weight:600}
@@ -98,11 +97,6 @@ body.cinema-mode .cinema-exit-btn{display:inline-flex}
 .btn-unlock{background:linear-gradient(135deg,var(--accent-primary),var(--accent-violet));color:#fff;padding:.9rem 1.8rem;border-radius:30px;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(88,101,242,.45);transition:.2s}
 .btn-unlock:hover{filter:brightness(1.1)}
 .suggest-title{font-size:1.1rem;color:var(--accent-soft);margin:2rem 0 1rem;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:.5rem}
-.download-btn-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
-.btn-direct-download{background:var(--accent-green);color:#fff;padding:.6rem 1.2rem;border-radius:8px;font-weight:700;display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;box-shadow:0 4px 15px rgba(35,165,90,.35);transition:.2s}
-.btn-direct-download:hover{background:#1e8e4c}
-.btn-download-guide{background:linear-gradient(135deg,var(--accent-primary),#4752c4);color:#fff;padding:.6rem 1.2rem;border-radius:8px;font-weight:700;display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-size:.95rem;box-shadow:0 4px 15px rgba(88,101,242,.35);transition:.2s}
-.btn-download-guide:hover{filter:brightness(1.1)}
 .share-page-card{background:var(--bg-card);border-radius:16px;overflow:hidden;border:1px solid rgba(88,101,242,.25);max-width:800px;margin:0 auto;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .share-page-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg-bar)}
 .share-page-body{padding:2rem}
@@ -111,13 +105,9 @@ body.cinema-mode .cinema-exit-btn{display:inline-flex}
 .share-page-actions{display:flex;gap:1rem;flex-wrap:wrap}
 .btn-watch-now{background:var(--accent-green);color:#fff;padding:.9rem 2rem;border-radius:8px;font-weight:700;font-size:1.1rem;flex:1;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:none;cursor:pointer;transition:.2s}
 .btn-watch-now:hover{background:#1e8e4c}
-.btn-download-now{background:linear-gradient(135deg,var(--accent-primary),var(--accent-violet));color:#fff;padding:.9rem 2rem;border-radius:8px;font-weight:700;font-size:1.1rem;flex:1;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;transition:.2s}
-.btn-download-now:hover{filter:brightness(1.1)}
-.legal-card,.guide-card{background:var(--bg-card);border-radius:16px;padding:2rem;border:1px solid rgba(255,255,255,.08);margin-bottom:2rem}
-.legal-card h1,.guide-card h1{color:var(--accent-soft);font-size:1.6rem;margin-bottom:1.2rem;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:.5rem}
-.legal-card p,.legal-card ul,.guide-card p{color:var(--text-main);font-size:1rem;margin-bottom:1.2rem;line-height:1.8}
-.legal-card ul{padding-left:1.5rem}
-.guide-img{width:100%;max-width:600px;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.1);margin:1rem auto;display:block}
+.legal-card{background:var(--bg-card);border-radius:16px;padding:2rem;border:1px solid rgba(255,255,255,.08);margin-bottom:2rem}
+.legal-card h1{color:var(--accent-soft);font-size:1.6rem;margin-bottom:1.2rem;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:.5rem}
+.legal-card p{color:var(--text-main);font-size:1rem;margin-bottom:1.2rem;line-height:1.8}
 .btn-back-watch{background:var(--bg-input);color:#fff;padding:.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.08);transition:.2s;font-size:.9rem}
 .btn-back-watch:hover{background:var(--accent-primary);border-color:var(--accent-primary)}
 .admin-panel{background:var(--bg-card);border-radius:16px;padding:1.5rem;margin-bottom:2rem;border:1px solid rgba(255,255,255,.08)}
@@ -210,12 +200,11 @@ th{color:var(--text-muted);font-weight:600}
 @keyframes toastIn{from{transform:translateY(16px);opacity:0}to{transform:translateY(0);opacity:1}}
 .scroll-top-btn{position:fixed;bottom:24px;left:20px;z-index:900;width:44px;height:44px;border-radius:50%;background:var(--accent-primary);color:#fff;font-size:1.2rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.4);transition:.2s}
 .scroll-top-btn:hover{background:#4752c4;transform:translateY(-2px)}
-@media (max-width:700px){.header{padding:.8rem 1rem}.logo{font-size:1.4rem}.admin-panel{padding:1rem}.video-grid,.skeleton-grid{grid-template-columns:1fr}.admin-filters{grid-template-columns:1fr}.guide-card,.legal-card,.share-page-body{padding:1.2rem}.age-popup .age-btns{flex-direction:column}.share-page-actions{flex-direction:column}.unlock-container{min-height:280px;padding:1.4rem 1rem}.toast-container{right:50%;transform:translateX(50%);bottom:16px}.admin-tab{flex:1;text-align:center;padding:.5rem .6rem;font-size:.82rem}}
+@media (max-width:700px){.header{padding:.8rem 1rem}.logo{font-size:1.4rem}.admin-panel{padding:1rem}.video-grid,.skeleton-grid{grid-template-columns:1fr}.admin-filters{grid-template-columns:1fr}.legal-card,.share-page-body{padding:1.2rem}.age-popup .age-btns{flex-direction:column}.share-page-actions{flex-direction:column}.unlock-container{min-height:280px;padding:1.4rem 1rem}.toast-container{right:50%;transform:translateX(50%);bottom:16px}.admin-tab{flex:1;text-align:center;padding:.5rem .6rem;font-size:.82rem}}
 </style>
 </head>
 <body>
 
-<!-- AGE POPUP -->
 <div id="agePopup" class="age-popup-overlay" style="display:none;">
   <div class="age-popup">
     <h2>18+</h2>
@@ -240,7 +229,6 @@ th{color:var(--text-muted);font-weight:600}
 
 <main class="container">
 
-  <!-- ================= ADMIN PANEL ================= -->
   <div id="adminPanelSection" class="admin-panel hidden">
     <h2>
       <span>⚡ Admin Dashboard</span>
@@ -272,7 +260,6 @@ th{color:var(--text-muted);font-weight:600}
       <button type="button" class="admin-tab" data-tab="owner">🛡️ Owner</button>
     </div>
 
-    <!-- Settings -->
     <div class="admin-tab-panel active" data-panel="settings">
       <form id="settingsForm">
         <div class="form-group"><label>Site Name</label><input type="text" id="setSiteName" class="form-control" /></div>
@@ -288,15 +275,7 @@ th{color:var(--text-muted);font-weight:600}
         <div class="form-group"><label>Hero Subtitle</label><input type="text" id="setHeroSubtitle" class="form-control" /></div>
         <div class="form-group">
           <label>📝 Default Video Description</label>
-          <textarea id="setDefaultDesc" class="form-control" placeholder="যখন নতুন ভিডিও আপলোডে ডেসক্রিপশন খালি থাকবে, তখন এটা ব্যবহার হবে..."></textarea>
-          <small style="color:var(--text-muted);font-size:.75rem;">এই টেক্সট ভিডিও আপলোডে description খালি থাকলে স্বয়ংক্রিয়ভাবে বসবে</small>
-        </div>
-        <div style="margin-top:1rem;margin-bottom:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1);">
-          <h4 style="font-size:.9rem;color:var(--accent-soft);margin-bottom:.8rem;">📥 Download Guide Settings</h4>
-          <div class="form-group"><label>Guide Page Title</label><input type="text" id="setGuideTitle" class="form-control" /></div>
-          <div class="form-group"><label>Guide Text / Description</label><textarea id="setGuideText" class="form-control"></textarea></div>
-          <div class="form-group"><label>Guide Image 1 URL</label><input type="url" id="setGuideImg1" class="form-control" /></div>
-          <div class="form-group"><label>Guide Image 2 URL</label><input type="url" id="setGuideImg2" class="form-control" /></div>
+          <textarea id="setDefaultDesc" class="form-control" placeholder="নতুন ভিডিওতে description খালি থাকলে এটা ব্যবহার হবে..."></textarea>
         </div>
         <div style="margin-top:1rem;margin-bottom:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1);">
           <h4 style="font-size:.9rem;color:var(--accent-soft);margin-bottom:.8rem;">📜 Legal Pages Text</h4>
@@ -308,11 +287,10 @@ th{color:var(--text-muted);font-weight:600}
       </form>
     </div>
 
-    <!-- Ads -->
     <div class="admin-tab-panel" data-panel="ads">
       <form id="adsForm">
         <div class="form-group"><label>Ad 1: Home Page (Top)</label><textarea id="setAdTop" class="form-control"></textarea></div>
-        <div class="form-group"><label>Ad 2: Home Page (Native/Below Grid)</label><textarea id="setAdNative" class="form-control"></textarea></div>
+        <div class="form-group"><label>Ad 2: Home Page (Native)</label><textarea id="setAdNative" class="form-control"></textarea></div>
         <div class="form-group"><label>Ad 3: Watch Page (Below Video)</label><textarea id="setAdWatch" class="form-control"></textarea></div>
         <div class="form-group"><label>Ad 4: Watch Page (Below Suggestions)</label><textarea id="setAdSuggest" class="form-control"></textarea></div>
         <div class="form-group"><label>Ad 5: Home Page (Bottom)</label><textarea id="setAdBottom" class="form-control"></textarea></div>
@@ -320,15 +298,13 @@ th{color:var(--text-muted);font-weight:600}
       </form>
     </div>
 
-    <!-- Upload -->
     <div class="admin-tab-panel" data-panel="upload">
       <form id="videoForm">
         <div class="form-group"><label>Video Title *</label><input type="text" id="vTitle" required class="form-control" /></div>
-        <div class="form-group"><label>Video Description <small style="color:var(--text-muted);">(খালি রাখলে ডিফল্ট ডেসক্রিপশন বসবে)</small></label><textarea id="vDesc" class="form-control"></textarea></div>
+        <div class="form-group"><label>Video Description</label><textarea id="vDesc" class="form-control"></textarea></div>
         <div class="form-group"><label>Duration (e.g. 10:30) *</label><input type="text" id="vDuration" required class="form-control" /></div>
-        <div class="form-group"><label>Thumbnail Image URL *</label><input type="url" id="vThumb" required class="form-control" /></div>
+        <div class="form-group"><label>Thumbnail Image URL *</label><input type="url" id="vThumb" required class="form-control" placeholder="https://..." /></div>
         <div class="form-group"><label>Video Embed URL / Iframe Code *</label><textarea id="vUrl" required class="form-control"></textarea></div>
-        <div class="form-group"><label>Direct Download URL (Optional)</label><input type="url" id="vDownloadUrl" class="form-control" placeholder="https://... (Google Drive হলে খালি রাখলেও অটো ডিটেক্ট হবে)" /></div>
         <div class="form-group">
           <label>🏷️ Category</label>
           <select id="vCategory" class="form-control"><option value="">— Uncategorized —</option></select>
@@ -344,7 +320,6 @@ th{color:var(--text-muted);font-weight:600}
       </form>
     </div>
 
-    <!-- Manage -->
     <div class="admin-tab-panel" data-panel="manage">
       <div class="admin-filters">
         <input type="text" id="adminSearch" class="form-control" placeholder="🔍 Search title…" />
@@ -367,46 +342,30 @@ th{color:var(--text-muted);font-weight:600}
       </div>
     </div>
 
-    <!-- Categories -->
     <div class="admin-tab-panel" data-panel="categories">
       <h3 style="font-size:1rem;color:var(--accent-soft);margin-bottom:1rem;">🏷️ Manage Categories</h3>
       <div class="cat-form-row">
-        <input type="text" id="newCatName" class="form-control" placeholder="নতুন ক্যাটাগরির নাম (যেমন: বাংলা নাটক)" />
+        <input type="text" id="newCatName" class="form-control" placeholder="নতুন ক্যাটাগরির নাম" />
         <button type="button" class="btn-admin btn-green" id="addCatBtn" style="width:auto;padding:.8rem 1.2rem;">+ Add</button>
       </div>
-      <div id="adminCatList">
-        <div style="color:var(--text-muted);font-size:.85rem;">Loading…</div>
-      </div>
+      <div id="adminCatList"><div style="color:var(--text-muted);font-size:.85rem;">Loading…</div></div>
     </div>
 
-    <!-- Owner -->
     <div class="admin-tab-panel" data-panel="owner">
       <div class="admin-owner-bar">
-        <div style="font-size:.85rem;color:var(--text-muted);">
-          🛡️ <strong>Owner Controls:</strong> আপনার নিজের ব্রাউজারে অ্যাড ও লক নিয়ন্ত্রণ করুন
-        </div>
+        <div style="font-size:.85rem;color:var(--text-muted);">🛡️ <strong>Owner Controls:</strong> এই ব্রাউজারে ads ও লক নিয়ন্ত্রণ</div>
         <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
           <button type="button" class="owner-btn" id="toggleOwnerNoAdsBtn">🚫 Ads on This Browser: OFF</button>
           <button type="button" class="owner-btn" id="resetMyUnlockBtn">🔓 Reset My 24h Unlock</button>
         </div>
       </div>
-      <div class="info-box">
-        <strong>ℹ️ Notes:</strong>
-        <ul style="margin-top:.4rem;padding-left:1.2rem;">
-          <li>Ads toggle শুধু এই ব্রাউজারে কাজ করবে।</li>
-          <li>24h Unlock reset করলে এই ব্রাউজারে আবার লক দেখাবে।</li>
-        </ul>
-      </div>
+      <div class="info-box">Ads toggle শুধু এই ব্রাউজারে কাজ করবে। Reset Unlock দিলে এই ব্রাউজারে ভিডিও আবার লক হবে।</div>
     </div>
   </div>
 
-  <!-- ================= USER SITE ================= -->
   <div id="userWebsiteContent">
-
-    <!-- Home -->
     <div id="homePageView">
       <div id="adTopContainer" class="ad-container"></div>
-
       <div class="hero-banner">
         <div class="hero-text">
           <h2 id="heroTitle">BANGLAVDHUB Premium</h2>
@@ -414,37 +373,25 @@ th{color:var(--text-muted);font-weight:600}
         </div>
         <a href="#" id="telegramBtn" target="_blank" rel="noopener" class="btn-telegram">✈️ Telegram</a>
       </div>
-
       <div id="categoryBar" class="category-bar" style="display:none;"></div>
-
       <h2 class="section-title">🔥 Most Viewed Videos</h2>
       <div id="topVideosGrid" class="video-grid hidden">
         <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
       </div>
-
       <div id="searchBanner" class="info-box hidden"></div>
-
       <h2 class="section-title" id="latestSectionTitle">🆕 Latest Videos</h2>
       <div id="loadingSkeleton" class="skeleton-grid">
         <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
       </div>
       <div id="videoGrid" class="video-grid hidden"></div>
-
       <div id="adNativeContainer" class="ad-container"></div>
-
-      <div id="loadMoreWrap" class="load-more-wrap hidden">
-        <button class="btn-load-more" id="loadMoreBtn">Load More</button>
-      </div>
+      <div id="loadMoreWrap" class="load-more-wrap hidden"><button class="btn-load-more" id="loadMoreBtn">Load More</button></div>
       <div id="loadStatus" class="load-status"></div>
-
       <div id="adBottomContainer" class="ad-container"></div>
     </div>
 
-    <!-- Share -->
     <div id="sharePageView" class="hidden">
-      <div style="margin-bottom:1rem;text-align:center;">
-        <a href="#" id="backToHomeFromShare" class="btn-back-watch">← Go to Home</a>
-      </div>
+      <div style="margin-bottom:1rem;text-align:center;"><a href="#" id="backToHomeFromShare" class="btn-back-watch">← Go to Home</a></div>
       <div id="shareErrorBox" class="error-box hidden" style="max-width:800px;margin:0 auto;"></div>
       <div class="share-page-card" id="sharePageCard">
         <img id="sharePageImg" class="share-page-img" src="" alt="Video Thumbnail">
@@ -453,13 +400,11 @@ th{color:var(--text-muted);font-weight:600}
           <p class="share-page-desc" id="sharePageDesc"></p>
           <div class="share-page-actions">
             <button class="btn-watch-now" id="shareWatchBtn" type="button">▶ Watch Now</button>
-            <a href="#" class="btn-download-now" id="shareDownloadBtn">📥 Download Video</a>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Watch -->
     <div id="watchPageView" class="hidden">
       <div class="watch-top-bar">
         <button type="button" class="btn-back-watch" id="watchBackHomeBtn">← Back to Home</button>
@@ -467,9 +412,7 @@ th{color:var(--text-muted);font-weight:600}
       </div>
       <div id="watchIframeContainer" class="iframe-container"></div>
       <button type="button" class="cinema-exit-btn" id="cinemaExitBtn">✕ Exit Cinema</button>
-
       <div id="adWatchContainer" class="ad-container"></div>
-
       <div class="watch-header" style="margin-top:1.5rem;">
         <div>
           <h1 class="watch-title" id="watchTitle"></h1>
@@ -479,41 +422,19 @@ th{color:var(--text-muted);font-weight:600}
             <span class="watch-stat-pill hidden" id="watchCategoryPill">🏷️</span>
           </div>
           <div class="watch-desc" id="watchDesc"></div>
-          <div class="download-btn-row">
-            <a href="#" id="directDownloadBtn" target="_blank" rel="noopener" class="btn-direct-download hidden">📥 Download Video Now</a>
-            <a href="#" id="downloadGuideBtn" class="btn-download-guide" onclick="openGuidePage(event)">📖 How to Download Video</a>
-          </div>
         </div>
       </div>
-
       <div class="watch-actions">
         <button class="action-btn copy" id="watchShareCopy" type="button">📋 Copy Link</button>
         <button class="action-btn share" id="watchShareNativeBtn" type="button">📤 Share</button>
       </div>
-
       <h2 class="suggest-title">You May Also Like</h2>
       <div id="suggestedVideosGrid" class="video-grid"></div>
       <div id="adSuggestContainer" class="ad-container"></div>
     </div>
 
-    <!-- Guide -->
-    <div id="guidePageView" class="hidden">
-      <div style="margin-bottom:1rem;">
-        <a href="#" id="backToWatchBtn" class="btn-back-watch" onclick="backToWatch(event)">← Back to Video</a>
-      </div>
-      <div class="guide-card">
-        <h1 id="guidePageTitle">কীভাবে ভিডিও ডাউনলোড করবেন</h1>
-        <p id="guidePageText" style="white-space:pre-wrap;">বিস্তারিত নির্দেশনা এখানে আসবে...</p>
-        <img id="guidePageImg1" src="" class="guide-img hidden" alt="Guide Step 1">
-        <img id="guidePageImg2" src="" class="guide-img hidden" alt="Guide Step 2">
-      </div>
-    </div>
-
-    <!-- Legal -->
     <div id="legalPageView" class="hidden">
-      <div style="margin-bottom:1rem;">
-        <a href="#" id="backToHomeFromLegal" class="btn-back-watch">← Back to Home</a>
-      </div>
+      <div style="margin-bottom:1rem;"><a href="#" id="backToHomeFromLegal" class="btn-back-watch">← Back to Home</a></div>
       <div class="legal-card">
         <h1 id="legalTitle">Privacy Policy</h1>
         <div id="legalContent" style="white-space:pre-wrap;"></div>
@@ -531,7 +452,6 @@ th{color:var(--text-muted);font-weight:600}
   </div>
 </footer>
 
-<!-- Edit Modal -->
 <div id="editModal" class="modal-overlay" role="dialog" aria-modal="true">
   <div class="modal-content">
     <button class="modal-close" id="closeEditBtn" aria-label="Close">&times;</button>
@@ -544,7 +464,6 @@ th{color:var(--text-muted);font-weight:600}
         <div class="form-group"><label>Duration</label><input type="text" id="eDuration" required class="form-control" /></div>
         <div class="form-group"><label>Thumbnail URL</label><input type="url" id="eThumb" required class="form-control" /></div>
         <div class="form-group"><label>Embed URL / Iframe</label><textarea id="eUrl" required class="form-control"></textarea></div>
-        <div class="form-group"><label>Direct Download URL</label><input type="url" id="eDownloadUrl" class="form-control" /></div>
         <div class="form-group">
           <label>🏷️ Category</label>
           <select id="eCategory" class="form-control"><option value="">— Uncategorized —</option></select>
@@ -562,7 +481,6 @@ th{color:var(--text-muted);font-weight:600}
   </div>
 </div>
 
-<!-- Telegram Popup -->
 <div id="tgPopup" class="tg-popup-overlay">
   <div class="tg-popup">
     <button class="tg-x" id="tgCloseX" aria-label="Close">&times;</button>
@@ -582,9 +500,7 @@ th{color:var(--text-muted);font-weight:600}
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 
 <script>
-/* ============================================================
-   CONFIG
-============================================================ */
+/* ============================================================ CONFIG */
 const firebaseConfig = {
   apiKey: "AIzaSyBN0LgYymz-qd__BBrceulBH04TTuGqQ_Y",
   authDomain: "banglahub-4eb08.firebaseapp.com",
@@ -600,14 +516,36 @@ auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(() => {});
 
 const ADMIN_EMAIL = "admin@banglahub.com";
 const CACHE_TTL = 10 * 60 * 1000;
-const CACHE_SCHEMA = "v24";
+const CACHE_SCHEMA = "v27";
 const PAGE_SIZE = 30;
 const FALLBACK_TS = firebase.firestore.Timestamp.fromMillis(946684800000);
 const viewedInSession = new Set();
 
-/* ============================================================
-   SHARE TO UNLOCK
-============================================================ */
+/* ============================================================ DOWNLOAD PREVENTION */
+(function antiDownload() {
+  document.addEventListener('contextmenu', function (e) {
+    if (isAdmin) return;
+    e.preventDefault();
+    showToast('ডাউনলোড বা কপি করা যাবে না', 'error');
+    return false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (isAdmin) return;
+    if ((e.ctrlKey && (e.key === 's' || e.key === 'S' || e.key === 'u' || e.key === 'U' || e.key === 'p' || e.key === 'P')) ||
+        (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) ||
+        e.key === 'F12') {
+      e.preventDefault();
+      showToast('এই কাজটি নিষিদ্ধ', 'error');
+      return false;
+    }
+  });
+  document.addEventListener('dragstart', function (e) {
+    if (isAdmin) return;
+    if (e.target && (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO')) e.preventDefault();
+  });
+})();
+
+/* ============================================================ SHARE UNLOCK */
 const UNLOCK_TTL = 24 * 60 * 60 * 1000;
 let currentWatermarkText = 'BANGLAVDHUB.COM';
 let shareUnlockEnabled = true;
@@ -642,9 +580,7 @@ function unlockVideo() {
   if (publicState.activeVideo) renderPlayer(publicState.activeVideo);
 }
 
-/* ============================================================
-   TOAST / SCROLL
-============================================================ */
+/* ============================================================ TOAST */
 function showToast(msg, type = 'success') {
   const c = document.getElementById('toastContainer');
   if (!c) return;
@@ -658,9 +594,7 @@ const scrollBtn = document.getElementById('scrollTopBtn');
 window.addEventListener('scroll', () => { scrollBtn.classList.toggle('hidden', window.scrollY < 320); }, { passive: true });
 scrollBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 
-/* ============================================================
-   POPUPS
-============================================================ */
+/* ============================================================ POPUPS */
 const POPUP_EXPIRY = 12 * 60 * 60 * 1000;
 function checkPopups() {
   if (isAdmin) return;
@@ -700,9 +634,7 @@ document.getElementById('tgJoinBtn').addEventListener('click', () => {
   setTimeout(closeTelegramPopup, 300);
 });
 
-/* ============================================================
-   UTILS
-============================================================ */
+/* ============================================================ UTILS */
 function escapeHtml(s) {
   if (s == null) return '';
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -719,39 +651,17 @@ function normalizeEmbed(raw) {
   if (!isHttpsUrl(url)) return '';
   return url;
 }
-function extractGdriveId(url) {
-  if (!url) return '';
-  const s = String(url).trim();
-  const patterns = [/\/file\/d\/([a-zA-Z0-9_-]{10,})/, /[?&]id=([a-zA-Z0-9_-]{10,})/, /\/open\?id=([a-zA-Z0-9_-]{10,})/, /\/uc\?id=([a-zA-Z0-9_-]{10,})/];
-  for (const p of patterns) { const m = s.match(p); if (m && m[1]) return m[1]; }
-  return '';
-}
+function isGdriveUrl(url) { return /^https:\/\/drive\.google\.com\//i.test(url || ''); }
 function gdriveToPreview(url) {
   if (!url) return '';
-  const id = extractGdriveId(url);
-  if (id) return 'https://drive.google.com/file/d/' + id + '/preview';
+  const m = String(url).match(/\/file\/d\/([a-zA-Z0-9_-]{10,})/) || String(url).match(/[?&]id=([a-zA-Z0-9_-]{10,})/);
+  if (m && m[1]) return 'https://drive.google.com/file/d/' + m[1] + '/preview';
   return url;
-}
-function gdriveToDownload(url) {
-  if (!url) return '';
-  const id = extractGdriveId(url);
-  if (id) return 'https://drive.google.com/uc?export=download&id=' + id;
-  return '';
-}
-function isGdriveUrl(url) { return /^https:\/\/drive\.google\.com\//i.test(url || ''); }
-function resolveDownloadUrl(v) {
-  if (!v) return '';
-  if (v.downloadUrl && isHttpsUrl(v.downloadUrl)) return v.downloadUrl;
-  if (v.type === 'gdrive') { const d = gdriveToDownload(v.videoUrl || ''); if (d) return d; }
-  if (isGdriveUrl(v.videoUrl)) { const d = gdriveToDownload(v.videoUrl); if (d) return d; }
-  return '';
 }
 function titleLower(t) { return String(t || '').toLowerCase().trim(); }
 function debounce(fn, ms) { let t; return function () { clearTimeout(t); t = setTimeout(fn, ms); }; }
 
-/* ============================================================
-   CACHE
-============================================================ */
+/* ============================================================ CACHE */
 function ck(k) { return 'cache_' + CACHE_SCHEMA + '_' + k; }
 function cacheSet(key, data) {
   try { localStorage.setItem(ck(key), JSON.stringify({ t: Date.now(), d: data })); }
@@ -782,9 +692,7 @@ function cacheClearPublic() {
   } catch (e) {}
 }
 
-/* ============================================================
-   SETTINGS & ADS
-============================================================ */
+/* ============================================================ SETTINGS */
 let cachedTelegramLink = '';
 async function loadSettingsDoc(docId, force) {
   const key = 'settings_' + docId;
@@ -816,18 +724,6 @@ function applyGeneralSettings(general) {
   if (general.defaultVideoDescription != null) {
     defaultVideoDescription = general.defaultVideoDescription;
     document.getElementById('setDefaultDesc').value = general.defaultVideoDescription;
-  }
-  if (general.guideTitle) { document.getElementById('guidePageTitle').textContent = general.guideTitle; document.getElementById('setGuideTitle').value = general.guideTitle; }
-  if (general.guideText) { document.getElementById('guidePageText').textContent = general.guideText; document.getElementById('setGuideText').value = general.guideText; }
-  if (general.guideImg1 && isHttpsUrl(general.guideImg1)) {
-    document.getElementById('guidePageImg1').src = general.guideImg1;
-    document.getElementById('guidePageImg1').classList.remove('hidden');
-    document.getElementById('setGuideImg1').value = general.guideImg1;
-  }
-  if (general.guideImg2 && isHttpsUrl(general.guideImg2)) {
-    document.getElementById('guidePageImg2').src = general.guideImg2;
-    document.getElementById('guidePageImg2').classList.remove('hidden');
-    document.getElementById('setGuideImg2').value = general.guideImg2;
   }
   if (general.privacyText) document.getElementById('setPrivacy').value = general.privacyText;
   if (general.dmcaText) document.getElementById('setDmca').value = general.dmcaText;
@@ -861,9 +757,7 @@ function renderAd(id, code) {
   try { const range = document.createRange(); range.selectNode(c); c.appendChild(range.createContextualFragment(code)); } catch (e) { console.warn('Ad error', id, e); }
 }
 
-/* ============================================================
-   CATEGORIES
-============================================================ */
+/* ============================================================ CATEGORIES */
 let allCategories = [];
 let activeCategoryId = '';
 
@@ -882,7 +776,7 @@ function fillCategorySelect(id) {
   if (!sel) return;
   const cur = sel.value;
   sel.innerHTML = '<option value="">— Uncategorized —</option>' +
-    allCategories.map(c => `<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)}</option>`).join('');
+    allCategories.map(c => '<option value="' + escapeHtml(c.id) + '">' + escapeHtml(c.name) + '</option>').join('');
   sel.value = cur;
 }
 function categoryName(id) {
@@ -895,9 +789,9 @@ function renderCategoryBar() {
   if (!bar) return;
   if (!allCategories.length) { bar.style.display = 'none'; return; }
   bar.style.display = 'flex';
-  const chips = [`<button class="category-chip${activeCategoryId === '' ? ' active' : ''}" data-cat="">🏠 All</button>`];
+  const chips = ['<button class="category-chip' + (activeCategoryId === '' ? ' active' : '') + '" data-cat="">🏠 All</button>'];
   allCategories.forEach(c => {
-    chips.push(`<button class="category-chip${activeCategoryId === c.id ? ' active' : ''}" data-cat="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`);
+    chips.push('<button class="category-chip' + (activeCategoryId === c.id ? ' active' : '') + '" data-cat="' + escapeHtml(c.id) + '">' + escapeHtml(c.name) + '</button>');
   });
   bar.innerHTML = chips.join('');
   bar.querySelectorAll('.category-chip').forEach(btn => {
@@ -935,7 +829,7 @@ document.getElementById('addCatBtn').onclick = async () => {
   if (!name) return showToast('Category name required', 'error');
   try {
     const exists = allCategories.find(c => (c.name || '').toLowerCase() === name.toLowerCase());
-    if (exists) return showToast('এই নামে ক্যাটাগরি ইতিমধ্যে আছে', 'error');
+    if (exists) return showToast('এই নামে ক্যাটাগরি আছে', 'error');
     await db.collection('categories').add({ name, createdAt: firebase.firestore.FieldValue.serverTimestamp() });
     document.getElementById('newCatName').value = '';
     cacheClearPublic();
@@ -966,10 +860,9 @@ async function deleteCategory(id) {
   if (!isAdmin) return;
   const cat = allCategories.find(c => c.id === id);
   if (!cat) return;
-  if (!confirm('"' + cat.name + '" ডিলিট করবেন? এই ক্যাটাগরির ভিডিওগুলো Uncategorized হয়ে যাবে।')) return;
+  if (!confirm('"' + cat.name + '" ডিলিট করবেন? ভিডিওগুলো Uncategorized হয়ে যাবে।')) return;
   try {
     await db.collection('categories').doc(id).delete();
-    // remove categoryId from videos with this category
     const snap = await db.collection('videos').where('categoryId', '==', id).get();
     const batch = db.batch();
     snap.docs.forEach(d => batch.update(d.ref, { categoryId: '' }));
@@ -984,9 +877,7 @@ async function deleteCategory(id) {
   } catch (e) { showToast('Delete failed: ' + e.message, 'error'); }
 }
 
-/* ============================================================
-   ADMIN VIEW / AUTH
-============================================================ */
+/* ============================================================ ADMIN VIEW */
 let isAdmin = false;
 let publicBooted = false;
 let adminViewMode = 'admin';
@@ -1000,7 +891,8 @@ function switchToSiteView() {
   window.scrollTo(0, 0);
   if (!publicBooted) { publicBooted = true; loadPublicSite(); }
 }
-function switchToAdminView(refresh = true) {
+function switchToAdminView(refresh) {
+  if (refresh === undefined) refresh = true;
   adminViewMode = 'admin';
   exitCinema();
   const fc = document.getElementById('watchIframeContainer');
@@ -1072,9 +964,7 @@ async function loadAdminSettingsForm() {
   fillCategorySelect('eCategory');
 }
 
-/* ============================================================
-   SETTINGS SAVE
-============================================================ */
+/* ============================================================ SAVE SETTINGS */
 document.getElementById('settingsForm').onsubmit = async (e) => {
   e.preventDefault();
   const btn = document.getElementById('saveSettingsBtn');
@@ -1087,10 +977,6 @@ document.getElementById('settingsForm').onsubmit = async (e) => {
     heroTitle: document.getElementById('setHeroTitle').value.trim(),
     heroSubtitle: document.getElementById('setHeroSubtitle').value.trim(),
     defaultVideoDescription: document.getElementById('setDefaultDesc').value.trim(),
-    guideTitle: document.getElementById('setGuideTitle').value.trim(),
-    guideText: document.getElementById('setGuideText').value.trim(),
-    guideImg1: document.getElementById('setGuideImg1').value.trim(),
-    guideImg2: document.getElementById('setGuideImg2').value.trim(),
     privacyText: document.getElementById('setPrivacy').value.trim(),
     dmcaText: document.getElementById('setDmca').value.trim(),
     termsText: document.getElementById('setTerms').value.trim()
@@ -1122,9 +1008,7 @@ document.getElementById('adsForm').onsubmit = async (e) => {
   finally { btn.disabled = false; btn.textContent = 'Save All Ads'; }
 };
 
-/* ============================================================
-   PUBLISH
-============================================================ */
+/* ============================================================ PUBLISH */
 document.getElementById('videoForm').onsubmit = async (e) => {
   e.preventDefault();
   if (!isAdmin) return;
@@ -1136,7 +1020,6 @@ document.getElementById('videoForm').onsubmit = async (e) => {
   const duration = document.getElementById('vDuration').value.trim();
   const thumb = document.getElementById('vThumb').value.trim();
   const rawUrl = document.getElementById('vUrl').value;
-  const dlUrl = document.getElementById('vDownloadUrl').value.trim();
   const type = document.getElementById('vType').value;
   const status = document.getElementById('vStatus').value;
   const featured = document.getElementById('vFeatured').value === 'yes';
@@ -1144,7 +1027,6 @@ document.getElementById('videoForm').onsubmit = async (e) => {
   if (!title) return showToast('Title required', 'error');
   if (!duration) return showToast('Duration required', 'error');
   if (!isHttpsUrl(thumb)) return showToast('Thumbnail must be https://', 'error');
-  if (dlUrl && !isHttpsUrl(dlUrl)) return showToast('Download URL must be https://', 'error');
   const finalUrl = normalizeEmbed(rawUrl);
   if (!finalUrl) return showToast('Invalid embed URL', 'error');
   btn.disabled = true; btn.textContent = 'Publishing…';
@@ -1152,7 +1034,8 @@ document.getElementById('videoForm').onsubmit = async (e) => {
     await db.collection('videos').add({
       title, description: desc, duration,
       titleLowercase: titleLower(title),
-      thumbnail: thumb, videoUrl: finalUrl, downloadUrl: dlUrl,
+      thumbnail: thumb, videoUrl: finalUrl,
+      downloadUrl: '',
       type, status, featured, categoryId, views: 0,
       createdAt: firebase.firestore.FieldValue.serverTimestamp()
     });
@@ -1165,9 +1048,7 @@ document.getElementById('videoForm').onsubmit = async (e) => {
   finally { btn.disabled = false; btn.textContent = 'Publish Video'; }
 };
 
-/* ============================================================
-   ADMIN LIST + STATS
-============================================================ */
+/* ============================================================ ADMIN LIST */
 const adminState = { cursor: null, pageIndex: 0, lastDocs: [] };
 function buildAdminQuery() {
   const term = (document.getElementById('adminSearch').value || '').trim().toLowerCase();
@@ -1198,16 +1079,13 @@ async function refreshAdminList(reset) {
       const v = doc.data() || {};
       const st = v.status || 'published';
       const cat = categoryName(v.categoryId);
-      return `<tr>
-        <td>${escapeHtml(v.title || '(untitled)')}${v.featured ? ' ⭐' : ''}</td>
-        <td>${cat ? escapeHtml(cat) : '<span style="color:var(--text-muted);">—</span>'}</td>
-        <td>${escapeHtml(st)}</td>
-        <td style="white-space:nowrap;">
-          <button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#23a55a;margin-right:4px;" data-link="${escapeHtml(doc.id)}">🔗 Link</button>
-          <button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#5865f2;margin-right:4px;" data-edit="${escapeHtml(doc.id)}">Edit</button>
-          <button class="btn-red-sm" data-del="${escapeHtml(doc.id)}">Del</button>
-        </td>
-      </tr>`;
+      return '<tr><td>' + escapeHtml(v.title || '(untitled)') + (v.featured ? ' ⭐' : '') + '</td>' +
+        '<td>' + (cat ? escapeHtml(cat) : '<span style="color:var(--text-muted);">—</span>') + '</td>' +
+        '<td>' + escapeHtml(st) + '</td>' +
+        '<td style="white-space:nowrap;">' +
+        '<button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#23a55a;margin-right:4px;" data-link="' + escapeHtml(doc.id) + '">🔗 Link</button>' +
+        '<button class="btn-admin btn-small" style="width:auto;display:inline-block;background:#5865f2;margin-right:4px;" data-edit="' + escapeHtml(doc.id) + '">Edit</button>' +
+        '<button class="btn-red-sm" data-del="' + escapeHtml(doc.id) + '">Del</button></td></tr>';
     }).join('');
     tbody.querySelectorAll('[data-link]').forEach(b => b.onclick = () => copyText(buildShareUrl(b.getAttribute('data-link')), '✅ Share লিংক কপি হয়েছে!'));
     tbody.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => openEditModal(b.getAttribute('data-edit')));
@@ -1272,7 +1150,6 @@ async function openEditModal(id) {
     document.getElementById('eDuration').value = v.duration || '';
     document.getElementById('eThumb').value = v.thumbnail || '';
     document.getElementById('eUrl').value = v.videoUrl || '';
-    document.getElementById('eDownloadUrl').value = v.downloadUrl || '';
     document.getElementById('eType').value = v.type || 'embed';
     document.getElementById('eStatus').value = v.status || 'published';
     document.getElementById('eFeatured').value = v.featured ? 'yes' : 'no';
@@ -1291,12 +1168,10 @@ document.getElementById('editForm').onsubmit = async (e) => {
   if (!desc) desc = defaultVideoDescription || '';
   const duration = document.getElementById('eDuration').value.trim();
   const thumb = document.getElementById('eThumb').value.trim();
-  const dlUrl = document.getElementById('eDownloadUrl').value.trim();
   const finalUrl = normalizeEmbed(document.getElementById('eUrl').value);
   const categoryId = document.getElementById('eCategory').value || '';
   if (!title) return showToast('Title required', 'error');
   if (!isHttpsUrl(thumb)) return showToast('Thumbnail must be https://', 'error');
-  if (dlUrl && !isHttpsUrl(dlUrl)) return showToast('Download URL must be https://', 'error');
   if (!finalUrl) return showToast('Invalid embed URL', 'error');
   const btn = document.getElementById('editSaveBtn');
   btn.disabled = true; btn.textContent = 'Saving…';
@@ -1304,7 +1179,8 @@ document.getElementById('editForm').onsubmit = async (e) => {
     await db.collection('videos').doc(id).update({
       title, description: desc, duration,
       titleLowercase: titleLower(title),
-      thumbnail: thumb, videoUrl: finalUrl, downloadUrl: dlUrl,
+      thumbnail: thumb, videoUrl: finalUrl,
+      downloadUrl: '',
       type: document.getElementById('eType').value,
       status: document.getElementById('eStatus').value,
       featured: document.getElementById('eFeatured').value === 'yes',
@@ -1319,9 +1195,7 @@ document.getElementById('editForm').onsubmit = async (e) => {
   finally { btn.disabled = false; btn.textContent = 'Update Video'; }
 };
 
-/* ============================================================
-   MIGRATION
-============================================================ */
+/* ============================================================ MIGRATION */
 async function checkMigrationNeeded() {
   const box = document.getElementById('migrationBox');
   const info = document.getElementById('migrationInfo');
@@ -1372,9 +1246,7 @@ document.getElementById('runMigrationBtn').onclick = async () => {
   finally { btn.disabled = false; }
 };
 
-/* ============================================================
-   PUBLIC STATE
-============================================================ */
+/* ============================================================ PUBLIC */
 const publicState = {
   searchTerm: '', isSearch: false, loaded: [], loadedIds: new Set(),
   cursor: null, pageIndex: 0, hasMore: true, isLoading: false,
@@ -1450,7 +1322,7 @@ async function loadPublicPage(reset) {
       videos = snap.docs.map(d => {
         const v = d.data() || {};
         return { id: d.id, title: v.title || '', description: v.description || '', duration: v.duration || '',
-          thumbnail: v.thumbnail || '', videoUrl: v.videoUrl || '', downloadUrl: v.downloadUrl || '',
+          thumbnail: v.thumbnail || '', videoUrl: v.videoUrl || '',
           type: v.type || 'embed', featured: !!v.featured, views: v.views || 0, categoryId: v.categoryId || '' };
       });
       cursorNext = snap.docs.length ? buildCursorFromDoc(snap.docs[snap.docs.length - 1], publicState.isSearch ? 'search' : 'main') : null;
@@ -1480,23 +1352,18 @@ function renderPublicVideos() {
   grid.innerHTML = publicState.loaded.map(v => {
     const thumb = isHttpsUrl(v.thumbnail) ? v.thumbnail : '';
     const cat = categoryName(v.categoryId);
-    return `
-      <div class="video-card" onclick="openWatchPage('${escapeHtml(v.id)}')">
-        <div class="thumbnail-wrapper">
-          ${v.featured ? '<span class="badge-featured">⭐ Featured</span>' : ''}
-          ${cat && !v.featured ? '<span class="badge-category">' + escapeHtml(cat) + '</span>' : ''}
-          <img src="${escapeHtml(thumb)}" class="thumbnail-img" loading="lazy" alt="${escapeHtml(v.title)}" onerror="this.style.opacity='0.15'" />
-          <span class="badge-type">${escapeHtml((v.type || 'embed').toUpperCase())}</span>
-          ${v.duration ? '<span class="badge-duration">' + escapeHtml(v.duration) + '</span>' : ''}
-        </div>
-        <div class="card-info">
-          <div class="video-title">${escapeHtml(v.title)}</div>
-          ${v.description ? '<div class="video-desc">' + escapeHtml(v.description) + '</div>' : ''}
-          <div class="card-actions">
-            <button class="card-share-btn" onclick="event.stopPropagation(); shareVideoById('${escapeHtml(v.id)}')" type="button">📤 Share</button>
-          </div>
-        </div>
-      </div>`;
+    return '<div class="video-card" onclick="openWatchPage(\'' + escapeHtml(v.id) + '\')">' +
+      '<div class="thumbnail-wrapper">' +
+      (v.featured ? '<span class="badge-featured">⭐ Featured</span>' : '') +
+      (cat && !v.featured ? '<span class="badge-category">' + escapeHtml(cat) + '</span>' : '') +
+      '<img src="' + escapeHtml(thumb) + '" class="thumbnail-img" loading="lazy" alt="' + escapeHtml(v.title) + '" onerror="this.style.opacity=\'0.15\'" />' +
+      (v.duration ? '<span class="badge-duration">' + escapeHtml(v.duration) + '</span>' : '') +
+      '</div>' +
+      '<div class="card-info"><div class="video-title">' + escapeHtml(v.title) + '</div>' +
+      (v.description ? '<div class="video-desc">' + escapeHtml(v.description) + '</div>' : '') +
+      '<div class="card-actions">' +
+      '<button class="card-share-btn" onclick="event.stopPropagation(); shareVideoById(\'' + escapeHtml(v.id) + '\')" type="button">📤 Share</button>' +
+      '</div></div></div>';
   }).join('');
 }
 document.getElementById('loadMoreBtn').onclick = () => {
@@ -1529,9 +1396,7 @@ document.getElementById('searchInput').addEventListener('input', () => {
 document.getElementById('searchInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); clearTimeout(searchDebounce); executeSearch(true); } });
 document.getElementById('searchBtn').addEventListener('click', () => { clearTimeout(searchDebounce); executeSearch(true); });
 
-/* ============================================================
-   VIEWS / ROUTING
-============================================================ */
+/* ============================================================ VIEWS */
 function hideAllViews() {
   exitCinema();
   const fc = document.getElementById('watchIframeContainer');
@@ -1539,19 +1404,20 @@ function hideAllViews() {
   fc.classList.remove('is-locked');
   document.getElementById('homePageView').classList.add('hidden');
   document.getElementById('watchPageView').classList.add('hidden');
-  document.getElementById('guidePageView').classList.add('hidden');
   document.getElementById('sharePageView').classList.add('hidden');
   document.getElementById('legalPageView').classList.add('hidden');
   window.scrollTo(0, 0);
 }
-function showHomePage(push = true) {
+function showHomePage(push) {
+  if (push === undefined) push = true;
   hideAllViews();
   document.getElementById('homePageView').classList.remove('hidden');
   if (push && location.search) { try { history.pushState(null, '', location.pathname); } catch (e) {} }
 }
 document.getElementById('watchBackHomeBtn').onclick = () => showHomePage(true);
 
-async function openWatchPage(videoId, push = true) {
+async function openWatchPage(videoId, push) {
+  if (push === undefined) push = true;
   hideAllViews();
   document.getElementById('watchPageView').classList.remove('hidden');
   document.getElementById('watchTitle').textContent = 'Loading…';
@@ -1559,7 +1425,6 @@ async function openWatchPage(videoId, push = true) {
   document.getElementById('watchViewsPill').textContent = '👁️ —';
   document.getElementById('watchDurationPill').classList.add('hidden');
   document.getElementById('watchCategoryPill').classList.add('hidden');
-  document.getElementById('directDownloadBtn').classList.add('hidden');
   let v = publicState.loaded.find(x => x.id === videoId);
   if (!v) {
     try {
@@ -1568,7 +1433,7 @@ async function openWatchPage(videoId, push = true) {
         const d = doc.data() || {};
         if ((d.status || 'published') === 'published') {
           v = { id: doc.id, title: d.title || '', description: d.description || '', duration: d.duration || '',
-            thumbnail: d.thumbnail || '', videoUrl: d.videoUrl || '', downloadUrl: d.downloadUrl || '',
+            thumbnail: d.thumbnail || '', videoUrl: d.videoUrl || '',
             type: d.type || 'embed', featured: !!d.featured, views: d.views || 0, categoryId: d.categoryId || '' };
         }
       }
@@ -1596,16 +1461,11 @@ async function openWatchPage(videoId, push = true) {
   if (catName) { catPill.textContent = '🏷️ ' + catName; catPill.classList.remove('hidden'); }
   else catPill.classList.add('hidden');
   document.getElementById('watchDesc').textContent = v.description || defaultVideoDescription || '';
-  const dlBtn = document.getElementById('directDownloadBtn');
-  const resolved = resolveDownloadUrl(v);
-  if (resolved) { dlBtn.href = resolved; dlBtn.classList.remove('hidden'); } else dlBtn.classList.add('hidden');
   renderPlayer(v);
   renderSuggestions(v);
 }
 
-/* ============================================================
-   CINEMA MODE
-============================================================ */
+/* ============================================================ CINEMA */
 function enterCinema() {
   const fc = document.getElementById('watchIframeContainer');
   if (!fc || fc.classList.contains('is-locked')) { showToast('ভিডিওটি আগে আনলক করুন', 'error'); return; }
@@ -1616,9 +1476,7 @@ document.getElementById('cinemaToggleBtn').onclick = enterCinema;
 document.getElementById('cinemaExitBtn').onclick = exitCinema;
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.body.classList.contains('cinema-mode')) exitCinema(); });
 
-/* ============================================================
-   PLAYER
-============================================================ */
+/* ============================================================ PLAYER */
 function renderPlayer(v) {
   exitCinema();
   const fc = document.getElementById('watchIframeContainer');
@@ -1636,22 +1494,16 @@ function renderPlayer(v) {
       iframe.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
       iframe.allowFullscreen = true;
       iframe.referrerPolicy = 'no-referrer';
-      if (v.type !== 'gdrive' && !isGdriveUrl(url)) iframe.sandbox = 'allow-scripts allow-same-origin allow-presentation allow-popups';
+      if (v.type !== 'gdrive' && !isGdriveUrl(url)) iframe.sandbox = 'allow-scripts allow-same-origin allow-presentation';
       fc.appendChild(iframe);
     }
   } else {
     fc.classList.add('is-locked');
-    fc.innerHTML = `
-      <div class="unlock-container">
-        <span class="unlock-icon">🔒</span>
-        <div class="unlock-text">ভিডিওটি লক করা আছে!</div>
-        <div class="unlock-desc">
-          ভিডিওটি দেখতে হলে নিচের বাটনে ক্লিক করে আমাদের ওয়েবসাইটটি আপনার বন্ধুদের সাথে শেয়ার করুন।
-          <br><br>
-          <strong style="color:#23a55a;">একবার শেয়ার করলেই ২৪ ঘণ্টার জন্য সব ভিডিও আনলক হয়ে যাবে!</strong>
-        </div>
-        <button class="btn-unlock" id="unlockVideoBtn" type="button">📤 Share to Unlock Video</button>
-      </div>`;
+    fc.innerHTML = '<div class="unlock-container"><span class="unlock-icon">🔒</span>' +
+      '<div class="unlock-text">ভিডিওটি লক করা আছে!</div>' +
+      '<div class="unlock-desc">ভিডিওটি দেখতে হলে নিচের বাটনে ক্লিক করে আমাদের ওয়েবসাইটটি শেয়ার করুন।<br><br>' +
+      '<strong style="color:#23a55a;">একবার শেয়ার করলেই ২৪ ঘণ্টার জন্য সব ভিডিও আনলক হবে!</strong></div>' +
+      '<button class="btn-unlock" id="unlockVideoBtn" type="button">📤 Share to Unlock Video</button></div>';
     document.getElementById('unlockVideoBtn').onclick = () => triggerUnlock(v.id, v.title);
   }
 }
@@ -1674,18 +1526,14 @@ function renderSuggestions(v) {
     return '<div class="video-card" onclick="openWatchPage(\'' + escapeHtml(x.id) + '\')">' +
       '<div class="thumbnail-wrapper">' +
       '<img src="' + escapeHtml(thumb) + '" class="thumbnail-img" loading="lazy" alt="' + escapeHtml(x.title) + '" onerror="this.style.opacity=\'0.15\'" />' +
-      '<span class="badge-type">' + escapeHtml((x.type || 'embed').toUpperCase()) + '</span>' +
       (x.duration ? '<span class="badge-duration">' + escapeHtml(x.duration) + '</span>' : '') +
-      '</div>' +
-      '<div class="card-info"><div class="video-title">' + escapeHtml(x.title) + '</div></div>' +
-      '</div>';
+      '</div><div class="card-info"><div class="video-title">' + escapeHtml(x.title) + '</div></div></div>';
   }).join('');
 }
 
-/* ============================================================
-   SHARE PAGE / GUIDE / LEGAL
-============================================================ */
-async function openSharePage(videoId, push = true) {
+/* ============================================================ SHARE / LEGAL */
+async function openSharePage(videoId, push) {
+  if (push === undefined) push = true;
   hideAllViews();
   document.getElementById('sharePageView').classList.remove('hidden');
   document.getElementById('shareErrorBox').classList.add('hidden');
@@ -1702,7 +1550,7 @@ async function openSharePage(videoId, push = true) {
         const d = doc.data() || {};
         if ((d.status || 'published') === 'published') {
           v = { id: doc.id, title: d.title || '', description: d.description || '',
-            thumbnail: d.thumbnail || '', downloadUrl: d.downloadUrl || '', videoUrl: d.videoUrl || '', type: d.type || 'embed' };
+            thumbnail: d.thumbnail || '', videoUrl: d.videoUrl || '', type: d.type || 'embed' };
         }
       }
     } catch (e) {}
@@ -1718,24 +1566,10 @@ async function openSharePage(videoId, push = true) {
   document.getElementById('sharePageTitle').textContent = v.title || '';
   document.getElementById('sharePageDesc').textContent = v.description || defaultVideoDescription || 'No description available.';
   document.getElementById('shareWatchBtn').onclick = () => openWatchPage(v.id, true);
-  const dlBtn = document.getElementById('shareDownloadBtn');
-  const resolved = resolveDownloadUrl(v);
-  if (resolved) { dlBtn.href = resolved; dlBtn.target = '_blank'; dlBtn.rel = 'noopener'; dlBtn.onclick = null; }
-  else { dlBtn.href = '#'; dlBtn.removeAttribute('target'); dlBtn.onclick = (e) => { e.preventDefault(); openGuidePage(e, true); }; }
 }
-function openGuidePage(event, push = true) {
+async function openLegalPage(type, event, push) {
   if (event) event.preventDefault();
-  hideAllViews();
-  document.getElementById('guidePageView').classList.remove('hidden');
-  if (push) { try { history.pushState(null, '', '?page=guide'); } catch (e) {} }
-}
-function backToWatch(event) {
-  if (event) event.preventDefault();
-  if (publicState.activeVideo) openWatchPage(publicState.activeVideo.id, true);
-  else showHomePage(true);
-}
-async function openLegalPage(type, event, push = true) {
-  if (event) event.preventDefault();
+  if (push === undefined) push = true;
   hideAllViews();
   document.getElementById('legalPageView').classList.remove('hidden');
   const titleMap = { privacy: 'Privacy Policy', dmca: 'DMCA Policy', terms: 'Terms of Service' };
@@ -1761,21 +1595,19 @@ document.getElementById('backToHomeFromLegal').onclick = (e) => { e.preventDefau
 
 window.addEventListener('popstate', () => handleRouting(false));
 
-async function handleRouting(push = false) {
+async function handleRouting(push) {
+  if (push === undefined) push = false;
   const params = new URLSearchParams(location.search);
   const vid = params.get('v');
   const shareId = params.get('share');
   const page = params.get('page');
   if (vid) await openWatchPage(vid, push);
   else if (shareId) await openSharePage(shareId, push);
-  else if (page === 'guide') openGuidePage(null, push);
   else if (page === 'privacy' || page === 'dmca' || page === 'terms') await openLegalPage(page, null, push);
   else showHomePage(push);
 }
 
-/* ============================================================
-   TOP VIDEOS
-============================================================ */
+/* ============================================================ TOP VIDEOS */
 async function loadTopVideos() {
   const grid = document.getElementById('topVideosGrid');
   try {
@@ -1792,7 +1624,6 @@ async function loadTopVideos() {
       return '<div class="video-card" onclick="openWatchPage(\'' + escapeHtml(doc.id) + '\')">' +
         '<div class="thumbnail-wrapper">' +
         '<img src="' + escapeHtml(thumb) + '" class="thumbnail-img" loading="lazy" alt="' + escapeHtml(v.title) + '" onerror="this.style.opacity=\'0.15\'" />' +
-        '<span class="badge-type">TOP</span>' +
         (v.duration ? '<span class="badge-duration">' + escapeHtml(v.duration) + '</span>' : '') +
         '</div><div class="card-info"><div class="video-title">' + escapeHtml(v.title) + '</div></div></div>';
     }).join('');
@@ -1803,9 +1634,7 @@ async function loadTopVideos() {
   }
 }
 
-/* ============================================================
-   SHARE HELPERS
-============================================================ */
+/* ============================================================ SHARE HELPERS */
 function buildShareUrl(videoId) {
   return location.origin + location.pathname + '?share=' + encodeURIComponent(videoId);
 }
@@ -1849,9 +1678,7 @@ function fallbackCopy(text, msg) {
   document.body.removeChild(ta);
 }
 
-/* ============================================================
-   BOOT
-============================================================ */
+/* ============================================================ BOOT */
 async function loadPublicSite() {
   await loadSiteSettings(false);
   await loadCategories(false);
